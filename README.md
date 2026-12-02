@@ -38,21 +38,13 @@ Everything between "I have an idea" and "the video is published" — written as 
 
 ## The pipeline
 
-```mermaid
-flowchart LR
-    A[Idea] --> B[Content strategy]
-    B --> C[Script]
-    C --> D[Storyboard]
-    D --> E[Shoot or generate]
-    E --> F[Edit]
-    F --> G[Sound and music]
-    G --> H[Thumbnail and title]
-    H --> I[Publish]
-    I --> J[Analytics]
-    J --> B
-```
+<div align="center">
 
-Each box maps to a skill below. The collections supply the tools for each box.
+<img src=".pipeline.svg" width="100%" alt="Video creation pipeline: idea, content strategy, script, storyboard, shoot or generate, edit, sound and music, thumbnail and title, publish, analytics, then back to strategy">
+
+</div>
+
+Each stage maps to a skill below. The collections supply the tools for each stage.
 
 ## Skills
 

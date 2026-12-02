@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="340" viewBox="0 0 1240 340" role="img" aria-label="Video creation pipeline: idea, strategy, script, storyboard, shoot or generate, edit, sound, thumbnail, publish, analytics, then back to strategy">
+  <defs>
+    <linearGradient id="flow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#fa709a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#fee140;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="panel" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#161b22;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0d1117;stop-opacity:1" />
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#8b949e" />
+    </marker>
+    <marker id="arrowAccent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#fa709a" />
+    </marker>
+    <style>
+      .box { fill: #161b22; stroke: #30363d; stroke-width: 1.5; }
+      .box-accent { fill: #1b1116; stroke: #fa709a; stroke-width: 1.5; }
+      .stage { fill: #8b949e; font: 600 10px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; letter-spacing: 1.6px; }
+      .label { fill: #e6edf3; font: 600 15px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+      .edge { stroke: #8b949e; stroke-width: 1.6; fill: none; marker-end: url(#arrow); }
+      .edge-accent { stroke: #fa709a; stroke-width: 1.8; fill: none; marker-end: url(#arrowAccent); }
+      .caption { fill: #6e7681; font: 12px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <rect width="1240" height="340" fill="url(#panel)" rx="14" />
+  <rect x="1" y="1" width="1238" height="338" rx="14" fill="none" stroke="#21262d" stroke-width="2" />
+
+  <!-- Row 1 -->
+  <rect class="box" x="40" y="74" width="200" height="68" rx="10" />
+  <text class="stage" x="60" y="98">01 · SPARK</text>
+  <text class="label" x="60" y="124">Idea</text>
+
+  <rect class="box" x="280" y="74" width="200" height="68" rx="10" />
+  <text class="stage" x="300" y="98">02 · PLAN</text>
+  <text class="label" x="300" y="124">Content strategy</text>
+
+  <rect class="box" x="520" y="74" width="200" height="68" rx="10" />
+  <text class="stage" x="540" y="98">03 · WRITE</text>
+  <text class="label" x="540" y="124">Script</text>
+
+  <rect class="box" x="760" y="74" width="200" height="68" rx="10" />
+  <text class="stage" x="780" y="98">04 · PLAN SHOTS</text>
+  <text class="label" x="780" y="124">Storyboard</text>
+
+  <rect class="box" x="1000" y="74" width="200" height="68" rx="10" />
+  <text class="stage" x="1020" y="98">05 · CAPTURE</text>
+  <text class="label" x="1020" y="124">Shoot or generate</text>
+
+  <path class="edge" d="M 240 108 L 274 108" />
+  <path class="edge" d="M 480 108 L 514 108" />
+  <path class="edge" d="M 720 108 L 754 108" />
+  <path class="edge" d="M 960 108 L 994 108" />
+
+  <!-- Down into row 2 -->
+  <path class="edge" d="M 1100 142 L 1100 208" />
+
+  <!-- Row 2, right to left -->
+  <rect class="box" x="1000" y="214" width="200" height="68" rx="10" />
+  <text class="stage" x="1020" y="238">06 · CUT</text>
+  <text class="label" x="1020" y="264">Edit</text>
+
+  <rect class="box" x="760" y="214" width="200" height="68" rx="10" />
+  <text class="stage" x="780" y="238">07 · MIX</text>
+  <text class="label" x="780" y="264">Sound and music</text>
+
+  <rect class="box" x="520" y="214" width="200" height="68" rx="10" />
+  <text class="stage" x="540" y="238">08 · PACKAGE</text>
+  <text class="label" x="540" y="264">Thumbnail and title</text>
+
+  <rect class="box" x="280" y="214" width="200" height="68" rx="10" />
+  <text class="stage" x="300" y="238">09 · SHIP</text>
+  <text class="label" x="300" y="264">Publish</text>
+
+  <rect class="box-accent" x="40" y="214" width="200" height="68" rx="10" />
+  <text class="stage" x="60" y="238">10 · LEARN</text>
+  <text class="label" x="60" y="264">Analytics</text>
+
+  <path class="edge" d="M 1000 248 L 966 248" />
+  <path class="edge" d="M 760 248 L 726 248" />
+  <path class="edge" d="M 520 248 L 486 248" />
+  <path class="edge" d="M 280 248 L 246 248" />
+
+  <!-- Loop back to strategy -->
+  <path class="edge-accent" d="M 110 214 L 110 182 L 380 182 L 380 148" />
+  <text class="caption" x="128" y="174">feeds the next episode</text>
+</svg>
