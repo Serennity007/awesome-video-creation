@@ -7,10 +7,11 @@ Thank you for your interest in contributing! This project aims to be the best re
 ### Types of Contributions
 
 1. **New Skills** - Propose or add new video creation skills
-2. **Skill Improvements** - Enhance existing skills with better workflows, tools, or tips
-3. **Bug Fixes** - Fix typos, broken links, or formatting issues
-4. **Translations** - Add or improve Chinese/other language sections
-5. **Tool Updates** - Update tool recommendations with new options or pricing
+2. **Collection Entries** - Add a tool, model or dataset to a page under `collections/`
+3. **Skill Improvements** - Enhance existing skills with better workflows, tools, or tips
+4. **Bug Fixes** - Fix typos, broken links, or formatting issues
+5. **Translations** - Add or improve Chinese/other language sections
+6. **Tool Updates** - Update tool recommendations with new options or pricing
 
 ### Getting Started
 
@@ -76,6 +77,39 @@ Each skill should follow this structure:
 
 [Chinese summary of all sections]
 ```
+
+### Collection Entries
+
+The `collections/` pages are the resource layer: one row per tool, model, dataset or library.
+
+| Column | Rule |
+|--------|------|
+| Name | Link text is the project name, URL is the canonical repository or site — no tracking parameters |
+| What it does | One sentence. Say what it is *for*, not how popular it is |
+| Watch out for / Best for | One honest limitation. "Not maintained since 2024" is a valid entry |
+| Licence | SPDX identifier (`MIT`, `Apache-2.0`, `GPL-3.0`); `Custom` when the repo ships its own terms |
+| Stars | Do not edit by hand — `node scripts/awesome.mjs stars` writes this column |
+
+Rules that reviewers will apply:
+
+- **The link must resolve.** Run `node scripts/awesome.mjs check` before opening the PR.
+- **The project must be alive.** No push in two years and no successor means it does not belong on the page.
+- **No affiliate, referral or utm links.** Ever.
+- **No duplicate rows in the same table.** Cross-listing in a different collection is fine.
+- **Put it on the right page.** If a tool spans two categories, add it once and cross-link.
+
+### Maintenance Scripts
+
+Everything that can be checked mechanically is checked by `scripts/awesome.mjs`. It has no dependencies, so a plain Node 20 install is enough.
+
+```bash
+node scripts/awesome.mjs structure   # tables, cross-links, duplicate rows
+node scripts/awesome.mjs check       # every external link
+node scripts/awesome.mjs stars       # refresh the star columns
+node scripts/awesome.test.mjs        # unit tests for the scripts themselves
+```
+
+CI runs `structure` and the tests on every pull request. The nightly workflow runs `check`, and a weekly workflow runs `stars` and commits the result. If you touch a table, run `structure` locally first — it catches ragged rows before markdownlint does.
 
 ### Style Guidelines
 

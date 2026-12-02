@@ -66,6 +66,25 @@
 | [ショート動画戦略](skills/publishing/short-form-strategy.md) | TikTok、Reels、YouTube Shorts 用のバイラルショートコンテンツ制作 |
 | [マルチプラットフォーム公開](skills/publishing/multi-platform-publishing.md) | 複数のプラットフォームに効率的に動画コンテンツを配信 |
 
+## コレクション
+
+12 ページ、205 リンク。すべて開いて確認し、ライセンスを記録しています（本文は英語）。全体の索引は[コレクション一覧](collections/README.md)。
+
+| コレクション | 用途 |
+|------|------|
+| [Awesome リスト](collections/awesome-lists.md) | 他のリストを探す |
+| [オープンウェイト動画モデル](collections/ai-video-models.md) | ローカル生成 |
+| [ComfyUI とパイプライン](collections/comfyui-and-workflows.md) | 生成の自動化 |
+| [編集とコード](collections/editing-and-code.md) | 編集ソフトと CLI |
+| [音声とオーディオ](collections/voice-and-audio.md) | ナレーションと音楽 |
+| [アバターとリップシンク](collections/avatars-and-lipsync.md) | 写真を喋らせる |
+| [字幕と吹き替え](collections/subtitles-and-dubbing.md) | 文字起こしと翻訳 |
+| [アップスケールと修復](collections/upscale-and-restore.md) | 素材の救済 |
+| [データセットとベンチマーク](collections/datasets-and-benchmarks.md) | 評価の読み方 |
+| [無料素材](collections/free-assets.md) | 映像・音楽・フォント |
+| [学習リソース](collections/learning.md) | 本とチャンネル |
+| [スターター構成](collections/starter-stacks.md) | 予算別の構成 |
+
 ## 使い方
 
 ### はじめに

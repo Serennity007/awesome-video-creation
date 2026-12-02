@@ -66,6 +66,25 @@
 | [Стратегия коротких форматов](skills/publishing/short-form-strategy.md) | Создание вирусного короткого контента для TikTok, Reels и YouTube Shorts |
 | [Мультиплатформенная публикация](skills/publishing/multi-platform-publishing.md) | Эффективное распространение видеоконтента на нескольких платформах |
 
+## Коллекции
+
+12 страниц и 205 ссылок, каждая открыта и проверена, с указанием лицензии (на английском). Полный индекс: [Коллекции](collections/README.md).
+
+| Коллекция | Для чего |
+|------|------|
+| [Awesome-списки](collections/awesome-lists.md) | Найти другие списки |
+| [Открытые видеомодели](collections/ai-video-models.md) | Генерация локально |
+| [ComfyUI и пайплайны](collections/comfyui-and-workflows.md) | Автоматизация генерации |
+| [Монтаж и код](collections/editing-and-code.md) | Редакторы и CLI |
+| [Голос и звук](collections/voice-and-audio.md) | Озвучка и музыка |
+| [Аватары и липсинк](collections/avatars-and-lipsync.md) | Оживить фото |
+| [Субтитры и дубляж](collections/subtitles-and-dubbing.md) | Транскрипция и перевод |
+| [Апскейл и реставрация](collections/upscale-and-restore.md) | Спасти материал |
+| [Датасеты и бенчмарки](collections/datasets-and-benchmarks.md) | Читать рейтинги |
+| [Бесплатные ресурсы](collections/free-assets.md) | Видео, музыка, шрифты |
+| [Обучение](collections/learning.md) | Книги и каналы |
+| [Стартовые наборы](collections/starter-stacks.md) | Наборы по бюджету |
+
 ## Как использовать
 
 ### Начало работы
