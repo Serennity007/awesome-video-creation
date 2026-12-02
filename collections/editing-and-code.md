@@ -7,12 +7,12 @@ Editors, command-line tools, and the code-driven route. The short version: use a
 <!-- metrics:start -->
 **38 GitHub projects** · 988k stars combined · 102k forks · 95% pushed in the last 12 months.
 
-<sub>⭐ stars · ⑂ forks · **Updated** = last push · `Custom` = the repo ships its own licence. Tables are ordered by stars, not by preference. Metrics refresh weekly via [scripts/awesome.mjs](../scripts/awesome.mjs).</sub>
+<sub>**Updated** = last push · `Custom` = the repo ships its own licence. Tables are ordered by stars, not by preference. Metrics refresh weekly via [scripts/awesome.mjs](../scripts/awesome.mjs).</sub>
 <!-- metrics:end -->
 
 ## Editors
 
-| Tool | What it does | ⭐ / ⑂ | Updated | Licence |
+| Tool | What it does | Stars / forks | Updated | Licence |
 |---|---|---|---|---|
 | [OpenCut](https://github.com/OpenCut-app/OpenCut) | Open-source CapCut alternative: timeline editing in the browser or as a desktop app. Young project, fast-moving. | 100k · 10.0k | 2026-09 | MIT |
 | [Blender](https://github.com/blender/blender) | Video Sequencer plus full 3D, compositing and motion tracking. The one tool that covers everything if you learn it. | 23k · 3.8k | 2026-12 | Custom |
@@ -33,7 +33,7 @@ Editors, command-line tools, and the code-driven route. The short version: use a
 
 ## Utilities that save the day
 
-| Tool | What it does | ⭐ / ⑂ | Updated | Licence |
+| Tool | What it does | Stars / forks | Updated | Licence |
 |---|---|---|---|---|
 | [yt-dlp](https://github.com/yt-dlp/yt-dlp) | Download and archive video from hundreds of sites. For research and your own uploads. | 212k · 19k | 2026-12 | Unlicense |
 | [FFmpeg](https://github.com/FFmpeg/FFmpeg) | Encode, decode, cut, concat, filter, extract frames. Everything else is a wrapper around this. | 69k · 15k | 2026-12 | Custom |
@@ -53,7 +53,7 @@ Editors, command-line tools, and the code-driven route. The short version: use a
 
 ## Capture
 
-| Tool | What it does | ⭐ / ⑂ | Updated | Licence |
+| Tool | What it does | Stars / forks | Updated | Licence |
 |---|---|---|---|---|
 | [OBS Studio](https://github.com/obsproject/obs-studio) | Screen recording and streaming, with scenes, filters and a solid encoder. | 80k · 11k | 2026-11 | GPL-2.0 |
 | [Cap](https://github.com/CapSoftware/Cap) | Lightweight, shareable screen recordings with a clean UI. Open-source Loom alternative. | 26k · 2.5k | 2026-12 | Custom |
@@ -65,7 +65,7 @@ Editors, command-line tools, and the code-driven route. The short version: use a
 
 ## Code-driven video
 
-| Library | What it does | ⭐ / ⑂ | Updated | Licence |
+| Library | What it does | Stars / forks | Updated | Licence |
 |---|---|---|---|---|
 | [Manim (3b1b)](https://github.com/3b1b/manim) | The original by Grant Sanderson. Use it if you want the exact behaviour of his videos. | 97k · 8.0k | 2026-09 | MIT |
 | [Remotion](https://github.com/remotion-dev/remotion) | React components rendered to video. The best option for data-driven or templated video at scale. | 77k · 6.7k | 2026-12 | Custom |

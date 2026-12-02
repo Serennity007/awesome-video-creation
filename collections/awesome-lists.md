@@ -12,12 +12,12 @@ Two things to know before you click:
 <!-- metrics:start -->
 **32 GitHub projects** · 55k stars combined · 6.6k forks · 78% pushed in the last 12 months.
 
-<sub>⭐ stars · ⑂ forks · **Updated** = last push · `Custom` = the repo ships its own licence. Tables are ordered by stars, not by preference. Metrics refresh weekly via [scripts/awesome.mjs](../scripts/awesome.mjs).</sub>
+<sub>**Updated** = last push · `Custom` = the repo ships its own licence. Tables are ordered by stars, not by preference. Metrics refresh weekly via [scripts/awesome.mjs](../scripts/awesome.mjs).</sub>
 <!-- metrics:end -->
 
 ## Models and papers
 
-| List | What you get | ⭐ / ⑂ | Updated | Licence |
+| List | What you get | Stars / forks | Updated | Licence |
 |---|---|---|---|---|
 | [awesome-generative-ai](https://github.com/steven2358/awesome-generative-ai) | Broad commercial and open-source generative AI directory. Useful for spotting tools before they hit video-specific lists. | 13k · 2.9k | 2026-11 | CC0-1.0 |
 | [Awesome-Diffusion-Models](https://github.com/diff-usion/Awesome-Diffusion-Models) | The general diffusion index. Not video-specific, but the theory sections are still the best starting point. | 12k · 1.0k | 2024-08 | MIT |
@@ -32,7 +32,7 @@ Two things to know before you click:
 
 ## Face, portrait and lip sync
 
-| List | What you get | ⭐ / ⑂ | Updated | Licence |
+| List | What you get | Stars / forks | Updated | Licence |
 |---|---|---|---|---|
 | [awesome-talking-head-generation](https://github.com/harlanhong/awesome-talking-head-generation) | Audio-driven talking head papers, grouped by method family. | 1.9k · 139 | 2026-11 | Custom |
 | [Awesome-Talking-Head-Synthesis](https://github.com/Kedreamix/Awesome-Talking-Head-Synthesis) | Same territory, larger and better annotated; includes datasets and metrics. | 1.6k · 97 | 2026-12 | MIT |
@@ -40,7 +40,7 @@ Two things to know before you click:
 
 ## Editing, animation and code
 
-| List | What you get | ⭐ / ⑂ | Updated | Licence |
+| List | What you get | Stars / forks | Updated | Licence |
 |---|---|---|---|---|
 | [awesome-ffmpeg](https://github.com/transitive-bullshit/awesome-ffmpeg) | FFmpeg tutorials, wrappers, filters and GUI front-ends. The single best entry point to the tool everything else depends on. | 1.2k · 104 | 2026-12 | Custom |
 | [awesome-manim](https://github.com/ManimCommunity/awesome-manim) | Manim projects, plugins and tutorials. | 552 · 110 | 2026-11 | Custom |
@@ -48,7 +48,7 @@ Two things to know before you click:
 
 ## Audio and music
 
-| List | What you get | ⭐ / ⑂ | Updated | Licence |
+| List | What you get | Stars / forks | Updated | Licence |
 |---|---|---|---|---|
 | [awesome-whisper](https://github.com/sindresorhus/awesome-whisper) | Everything around Whisper: forks, wrappers, apps. | 2.4k · 257 | 2026-09 | CC0-1.0 |
 | [awesome-diarization](https://github.com/wq2012/awesome-diarization) | Speaker diarisation papers, libraries and datasets. | 1.9k · 258 | 2026-10 | Apache-2.0 |
@@ -59,14 +59,14 @@ Two things to know before you click:
 
 ## Datasets
 
-| List | What you get | ⭐ / ⑂ | Updated | Licence |
+| List | What you get | Stars / forks | Updated | Licence |
 |---|---|---|---|---|
 | [Awesome-Video-Datasets](https://github.com/xiaobai1217/Awesome-Video-Datasets) | Video datasets by task. Last major update in 2023, so treat the links as leads and verify licences yourself. | 1.7k · 121 | 2023-03 | Custom |
 | [Awesome-Face-Restoration](https://github.com/TaoWangzj/Awesome-Face-Restoration) | Face restoration papers and metrics. | 481 · 41 | 2026-03 | Custom |
 
 ## Prompts, workflows and Chinese-language kits
 
-| List | What you get | ⭐ / ⑂ | Updated | Licence |
+| List | What you get | Stars / forks | Updated | Licence |
 |---|---|---|---|---|
 | [awesome-video-stabilization](https://github.com/yaochih/awesome-video-stabilization) | Stabilisation methods, mostly classical CV. | 561 · 65 | 2025-07 | Custom |
 | [awesome-human-motion](https://github.com/derikon/awesome-human-motion) | Human motion capture and generation resources. | 497 · 51 | 2020-01 | Custom |

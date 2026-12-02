@@ -7,12 +7,12 @@ How video models are trained and scored. Read this before you believe a comparis
 <!-- metrics:start -->
 **16 GitHub projects** · 27k stars combined · 4.2k forks · 38% pushed in the last 12 months.
 
-<sub>⭐ stars · ⑂ forks · **Updated** = last push · `Custom` = the repo ships its own licence. Tables are ordered by stars, not by preference. Metrics refresh weekly via [scripts/awesome.mjs](../scripts/awesome.mjs).</sub>
+<sub>**Updated** = last push · `Custom` = the repo ships its own licence. Tables are ordered by stars, not by preference. Metrics refresh weekly via [scripts/awesome.mjs](../scripts/awesome.mjs).</sub>
 <!-- metrics:end -->
 
 ## Benchmarks
 
-| Benchmark | What it measures | ⭐ / ⑂ | Updated | Licence |
+| Benchmark | What it measures | Stars / forks | Updated | Licence |
 |---|---|---|---|---|
 | [SlowFast](https://github.com/facebookresearch/SlowFast) | Video understanding baseline. Useful when your generated motion has to be measurable. | 7.5k · 1.3k | 2026-03 | Apache-2.0 |
 | [vmaf](https://github.com/Netflix/vmaf) | Perceptual quality metric used in encoding decisions across the industry. | 5.7k · 857 | 2026-12 | Custom |
@@ -27,7 +27,7 @@ The [VBench project page](https://vchitect.github.io/VBench-project/) keeps the 
 
 ## Datasets and corpora
 
-| Resource | What you get | ⭐ / ⑂ | Updated | Licence |
+| Resource | What you get | Stars / forks | Updated | Licence |
 |---|---|---|---|---|
 | [Awesome-Video-Datasets](https://github.com/xiaobai1217/Awesome-Video-Datasets) | Index of video datasets by task, from action recognition to captioning. | 1.7k · 121 | 2023-03 | Custom |
 | [Panda-70M](https://github.com/snap-research/Panda-70M) | 70 million video-caption pairs built with cross-modality teachers, plus tooling. | 710 · 29 | 2024-10 | Custom |

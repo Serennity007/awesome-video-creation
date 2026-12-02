@@ -7,12 +7,12 @@ Transcription, caption styling, translation and localisation. Whisper made trans
 <!-- metrics:start -->
 **28 GitHub projects** · 458k stars combined · 49k forks · 86% pushed in the last 12 months.
 
-<sub>⭐ stars · ⑂ forks · **Updated** = last push · `Custom` = the repo ships its own licence. Tables are ordered by stars, not by preference. Metrics refresh weekly via [scripts/awesome.mjs](../scripts/awesome.mjs).</sub>
+<sub>**Updated** = last push · `Custom` = the repo ships its own licence. Tables are ordered by stars, not by preference. Metrics refresh weekly via [scripts/awesome.mjs](../scripts/awesome.mjs).</sub>
 <!-- metrics:end -->
 
 ## Transcribe
 
-| Tool | Best for | ⭐ / ⑂ | Updated | Licence |
+| Tool | Best for | Stars / forks | Updated | Licence |
 |---|---|---|---|---|
 | [Whisper](https://github.com/openai/whisper) | The reference implementation. Use it to produce honest baseline transcripts. | 114k · 14k | 2026-08 | MIT |
 | [whisper.cpp](https://github.com/ggml-org/whisper.cpp) | CPU and Apple-silicon transcription with no Python. Ideal for batch jobs on a laptop. | 56k · 6.4k | 2026-12 | MIT |
@@ -25,7 +25,7 @@ Transcription, caption styling, translation and localisation. Whisper made trans
 | [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) | On-device speech stack: ASR, TTS, diarisation and VAD in one runtime. | 16k · 2.0k | 2026-12 | Apache-2.0 |
 | [insanely-fast-whisper](https://github.com/Vaibhavs10/insanely-fast-whisper) | Batched Whisper that finishes a podcast in minutes. | 13k · 951 | 2025-10 | Apache-2.0 |
 | [WhisperLiveKit](https://github.com/QuentinFuxa/WhisperLiveKit) | Real-time transcription with diarisation and translation, local. | 11k · 1.2k | 2026-12 | Apache-2.0 |
-| [pyannote-audio](https://github.com/pyannote/pyannote-audio) | Speaker diarisation, the component every multi-speaker caption job needs. | 11k · 1.2k | 2026-12 | MIT |
+| [pyannote-audio](https://github.com/pyannote/pyannote-audio) | Speaker diarisation, the component every multi-speaker caption job needs. | 11k · 1.2k | 2026-11 | MIT |
 | [SmartSub](https://github.com/buxuku/SmartSub) | Desktop batch tool: transcribe, translate, clone a voice and burn in, all offline. | 6.2k · 514 | 2026-11 | MIT |
 | [whisper-diarization](https://github.com/MahmoudAshraf97/whisper-diarization) | Whisper plus diarisation, wired together already. | 5.7k · 500 | 2026-08 | BSD-2-Clause |
 | [Qwen3-ASR](https://github.com/QwenLM/Qwen3-ASR) | Alibaba's ASR family, strong on Chinese dialects and noisy audio. | 4.0k · 375 | 2026-06 | Apache-2.0 |
@@ -35,7 +35,7 @@ Transcription, caption styling, translation and localisation. Whisper made trans
 
 ## Edit and typeset
 
-| Tool | Best for | ⭐ / ⑂ | Updated | Licence |
+| Tool | Best for | Stars / forks | Updated | Licence |
 |---|---|---|---|---|
 | [SubtitleEdit](https://github.com/SubtitleEdit/subtitleedit) | The Swiss army knife of subtitle editing: timing, spell check, format conversion, batch fixes. | 15k · 1.4k | 2026-12 | MIT |
 | [video-subtitle-extractor](https://github.com/YaoFANGUK/video-subtitle-extractor) | Pulls hard-coded subtitles out of a video as SRT. | 9.8k · 991 | 2026-04 | Apache-2.0 |
@@ -43,7 +43,7 @@ Transcription, caption styling, translation and localisation. Whisper made trans
 
 ## Translate and dub
 
-| Tool | Best for | ⭐ / ⑂ | Updated | Licence |
+| Tool | Best for | Stars / forks | Updated | Licence |
 |---|---|---|---|---|
 | [pyVideoTrans](https://github.com/jianchang512/pyvideotrans) | End-to-end video translation: transcribe, translate, synthesise speech, embed subtitles. | 20k · 2.5k | 2026-12 | GPL-3.0 |
 | [YouDub Desktop](https://github.com/liuzhao1225/YouDub-Desktop) | Localisation pipeline for YouTube and Bilibili, with voice cloning and audio mixing. | 5.9k · 635 | 2026-12 | Apache-2.0 |
@@ -56,7 +56,7 @@ For the voice side of dubbing, see [Voice and audio](voice-and-audio.md). For li
 
 ## Remove burnt-in subtitles
 
-| Tool | Best for | ⭐ / ⑂ | Updated | Licence |
+| Tool | Best for | Stars / forks | Updated | Licence |
 |---|---|---|---|---|
 | [video-subtitle-remover](https://github.com/YaoFANGUK/video-subtitle-remover) | Removes hard-coded subtitles and text watermarks without losing resolution. | 14k · 1.7k | 2026-06 | Apache-2.0 |
 

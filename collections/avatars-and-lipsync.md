@@ -7,12 +7,12 @@ Turning a photo or a clip into a talking person. This is the highest-risk catego
 <!-- metrics:start -->
 **35 GitHub projects** · 232k stars combined · 31k forks · 60% pushed in the last 12 months.
 
-<sub>⭐ stars · ⑂ forks · **Updated** = last push · `Custom` = the repo ships its own licence. Tables are ordered by stars, not by preference. Metrics refresh weekly via [scripts/awesome.mjs](../scripts/awesome.mjs).</sub>
+<sub>**Updated** = last push · `Custom` = the repo ships its own licence. Tables are ordered by stars, not by preference. Metrics refresh weekly via [scripts/awesome.mjs](../scripts/awesome.mjs).</sub>
 <!-- metrics:end -->
 
 ## Talking head from a still
 
-| Tool | Input → output | ⭐ / ⑂ | Updated | Licence |
+| Tool | Input → output | Stars / forks | Updated | Licence |
 |---|---|---|---|---|
 | [LivePortrait](https://github.com/KlingAIResearch/LivePortrait) | One portrait plus a driving video or audio → expressive animation with good eye and lip detail. | 20k · 2.1k | 2026-06 | Custom |
 | [Duix-Avatar](https://github.com/duixcom/Duix-Avatar) | An open toolkit for offline digital-human video and cloning, with a usable UI. | 17k · 2.8k | 2026-04 | Custom |
@@ -33,7 +33,7 @@ Turning a photo or a clip into a talking person. This is the highest-risk catego
 
 ## Lip sync onto existing footage
 
-| Tool | Best for | ⭐ / ⑂ | Updated | Licence |
+| Tool | Best for | Stars / forks | Updated | Licence |
 |---|---|---|---|---|
 | [Wav2Lip](https://github.com/Rudrabha/Wav2Lip) | The 2020 baseline. Fast, well understood, visibly dated. | 13k · 2.8k | 2025-06 | Custom |
 | [InfiniteTalk](https://github.com/MeiGen-AI/InfiniteTalk) | Unlimited-length talking video from a still or an existing clip. | 8.5k · 1.5k | 2026-05 | Apache-2.0 |
@@ -48,7 +48,7 @@ Turning a photo or a clip into a talking person. This is the highest-risk catego
 
 ## Face swap and reenactment
 
-| Tool | Best for | ⭐ / ⑂ | Updated | Licence |
+| Tool | Best for | Stars / forks | Updated | Licence |
 |---|---|---|---|---|
 | [FaceFusion](https://github.com/facefusion/facefusion) | The maintained face-swap pipeline with a CLI and a clean UI. | 31k · 5.1k | 2026-12 | Custom |
 | [DeepFaceLab](https://github.com/iperov/DeepFaceLab) | The historical standard for deepfake training. Archived, but its documentation is still the best explanation of the workflow. | 19k · 983 | 2024-11 | GPL-3.0 |

@@ -7,24 +7,24 @@ Making old, small or noisy footage usable. The honest framing: upscaling makes v
 <!-- metrics:start -->
 **22 GitHub projects** · 238k stars combined · 26k forks · 32% pushed in the last 12 months.
 
-<sub>⭐ stars · ⑂ forks · **Updated** = last push · `Custom` = the repo ships its own licence. Tables are ordered by stars, not by preference. Metrics refresh weekly via [scripts/awesome.mjs](../scripts/awesome.mjs).</sub>
+<sub>**Updated** = last push · `Custom` = the repo ships its own licence. Tables are ordered by stars, not by preference. Metrics refresh weekly via [scripts/awesome.mjs](../scripts/awesome.mjs).</sub>
 <!-- metrics:end -->
 
 ## Upscale
 
-| Tool | Best for | ⭐ / ⑂ | Updated | Licence |
+| Tool | Best for | Stars / forks | Updated | Licence |
 |---|---|---|---|---|
 | [Upscayl](https://github.com/upscayl/upscayl) | Desktop app with sensible models and batch mode. The least fiddly way to start. | 54k · 2.9k | 2026-12 | AGPL-3.0 |
 | [Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN) | The general-purpose upscaler everything else is compared to, with video support. | 38k · 4.6k | 2024-08 | BSD-3-Clause |
 | [Video2X](https://github.com/k4yt3x/video2x) | Pipeline that combines upscaling and frame interpolation for whole videos. | 23k · 2.0k | 2026-03 | AGPL-3.0 |
-| [Waifu2x-Extension-GUI](https://github.com/AaronFeng753/Waifu2x-Extension-GUI) | Batch upscale and interpolate images and video with a Windows GUI. | 17k · 1.1k | 2026-12 | Custom |
+| [Waifu2x-Extension-GUI](https://github.com/AaronFeng753/Waifu2x-Extension-GUI) | Batch upscale and interpolate images and video with a Windows GUI. | 17k · 1.1k | 2026-11 | Custom |
 | [SeedVR2 for ComfyUI](https://github.com/numz/ComfyUI-SeedVR2_VideoUpscaler) | One-step diffusion upscaling inside a ComfyUI graph, with temporal consistency. | 3.0k · 260 | 2026-11 | Apache-2.0 |
 | [dandere2x](https://github.com/akai-katto/dandere2x) | Upscale anime efficiently by only processing changed regions. | 1.5k · 72 | 2026-12 | GPL-3.0 |
 | [Upscale-Hub](https://github.com/Sirosky/Upscale-Hub) | A hub for comparing and running different upscalers. | 370 · 11 | 2025-06 | Custom |
 
 ## Restore faces and stills
 
-| Tool | Best for | ⭐ / ⑂ | Updated | Licence |
+| Tool | Best for | Stars / forks | Updated | Licence |
 |---|---|---|---|---|
 | [GFPGAN](https://github.com/TencentARC/GFPGAN) | Fast face restoration for old footage. Can smooth away character. | 38k · 6.3k | 2024-07 | Custom |
 | [IOPaint](https://github.com/Sanster/IOPaint) | Remove objects, logos and subtitles from footage frames. Archived, but the models still work. | 23k · 2.6k | 2025-04 | Apache-2.0 |
@@ -35,7 +35,7 @@ Making old, small or noisy footage usable. The honest framing: upscaling makes v
 
 ## Frame interpolation
 
-| Tool | Best for | ⭐ / ⑂ | Updated | Licence |
+| Tool | Best for | Stars / forks | Updated | Licence |
 |---|---|---|---|---|
 | [DAIN](https://github.com/baowenbo/DAIN) | Depth-aware interpolation. Slow, but handles occlusion better than most. | 8.3k · 828 | 2023-02 | MIT |
 | [ECCV2022-RIFE](https://github.com/hzwer/ECCV2022-RIFE) | The original RIFE release behind most interpolation GUIs. | 5.8k · 581 | 2025-09 | MIT |

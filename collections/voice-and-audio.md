@@ -7,12 +7,12 @@ Narration, music and repair. Audio is the cheapest place to gain perceived quali
 <!-- metrics:start -->
 **45 GitHub projects** · 880k stars combined · 102k forks · 78% pushed in the last 12 months.
 
-<sub>⭐ stars · ⑂ forks · **Updated** = last push · `Custom` = the repo ships its own licence. Tables are ordered by stars, not by preference. Metrics refresh weekly via [scripts/awesome.mjs](../scripts/awesome.mjs).</sub>
+<sub>**Updated** = last push · `Custom` = the repo ships its own licence. Tables are ordered by stars, not by preference. Metrics refresh weekly via [scripts/awesome.mjs](../scripts/awesome.mjs).</sub>
 <!-- metrics:end -->
 
 ## Text to speech and voice cloning
 
-| Tool | Best for | ⭐ / ⑂ | Updated | Licence |
+| Tool | Best for | Stars / forks | Updated | Licence |
 |---|---|---|---|---|
 | [VoiceStudio](https://github.com/debpalash/VoiceStudio) | A local ElevenLabs alternative: cloning, voice design and dubbing in one desktop app. | 122k · 14k | 2026-12 | AGPL-3.0 |
 | [GPT-SoVITS](https://github.com/bilibili/GPT-SoVITS) | Few-shot cloning from about a minute of audio, with a large Chinese-language community and a WebUI. | 64k · 6.8k | 2026-11 | MIT |
@@ -50,13 +50,13 @@ Narration, music and repair. Audio is the cheapest place to gain perceived quali
 
 ## Voice conversion
 
-| Tool | Best for | ⭐ / ⑂ | Updated | Licence |
+| Tool | Best for | Stars / forks | Updated | Licence |
 |---|---|---|---|---|
 | [RVC WebUI](https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI) | Retrain a voice from under ten minutes of audio and convert existing recordings. | 39k · 5.4k | 2026-08 | MIT |
 
 ## Music and sound effects
 
-| Tool | Best for | ⭐ / ⑂ | Updated | Licence |
+| Tool | Best for | Stars / forks | Updated | Licence |
 |---|---|---|---|---|
 | [ultimatevocalremovergui](https://github.com/Anjok07/ultimatevocalremovergui) | Stem separation: vocals, drums, bass. The practical first step of any remix. | 27k · 2.1k | 2026-10 | MIT |
 | [AudioCraft / MusicGen](https://github.com/facebookresearch/audiocraft) | Meta's music and audio generation library; MusicGen is still the reference baseline. | 24k · 2.7k | 2026-03 | MIT |

@@ -9,7 +9,7 @@ Star counts refresh weekly. Licences come from each repository; `Custom` means t
 <!-- metrics:start -->
 **29 GitHub projects** · 241k stars combined · 29k forks · 69% pushed in the last 12 months.
 
-<sub>⭐ stars · ⑂ forks · **Updated** = last push · `Custom` = the repo ships its own licence. Tables are ordered by stars, not by preference. Metrics refresh weekly via [scripts/awesome.mjs](../scripts/awesome.mjs).</sub>
+<sub>**Updated** = last push · `Custom` = the repo ships its own licence. Tables are ordered by stars, not by preference. Metrics refresh weekly via [scripts/awesome.mjs](../scripts/awesome.mjs).</sub>
 <!-- metrics:end -->
 
 ## Start here
@@ -23,7 +23,7 @@ Star counts refresh weekly. Licences come from each repository; `Custom` means t
 
 ## The models
 
-| Model | Good at | Watch out for | ⭐ / ⑂ | Updated | Licence |
+| Model | Good at | Watch out for | Stars / forks | Updated | Licence |
 |---|---|---|---|---|---|
 | [Open-Sora](https://github.com/hpcaitech/Open-Sora) | A complete, readable training stack: data pipeline, captioning, training and inference. | Quality trails the top Chinese labs; treat it as an education and research base. | 30k · 3.1k | 2026-04 | Apache-2.0 |
 | [Stable Video Diffusion](https://github.com/Stability-AI/generative-models) | Image-to-video with a permissive licence and wide tooling support. | Dated quality; the repository is no longer actively developed. | 27k · 3.1k | 2025-12 | MIT |

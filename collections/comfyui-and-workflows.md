@@ -7,12 +7,12 @@ Where AI video actually gets assembled: node graphs, wrapper nodes, and the Pyth
 <!-- metrics:start -->
 **35 GitHub projects** · 364k stars combined · 46k forks · 80% pushed in the last 12 months.
 
-<sub>⭐ stars · ⑂ forks · **Updated** = last push · `Custom` = the repo ships its own licence. Tables are ordered by stars, not by preference. Metrics refresh weekly via [scripts/awesome.mjs](../scripts/awesome.mjs).</sub>
+<sub>**Updated** = last push · `Custom` = the repo ships its own licence. Tables are ordered by stars, not by preference. Metrics refresh weekly via [scripts/awesome.mjs](../scripts/awesome.mjs).</sub>
 <!-- metrics:end -->
 
 ## Engines
 
-| Project | What it gives you | ⭐ / ⑂ | Updated | Licence |
+| Project | What it gives you | Stars / forks | Updated | Licence |
 |---|---|---|---|---|
 | [ComfyUI](https://github.com/Comfy-Org/ComfyUI) | Node-graph execution for diffusion models, with video model support, API mode and a huge custom-node ecosystem. | 150k · 18k | 2026-12 | GPL-3.0 |
 | [diffusers](https://github.com/huggingface/diffusers) | The reference Python library. If a model has no ComfyUI node yet, this is how you run it. | 35k · 7.5k | 2026-12 | Apache-2.0 |
@@ -21,7 +21,7 @@ Where AI video actually gets assembled: node graphs, wrapper nodes, and the Pyth
 
 ## ComfyUI layers
 
-| Project | What it adds | ⭐ / ⑂ | Updated | Licence |
+| Project | What it adds | Stars / forks | Updated | Licence |
 |---|---|---|---|---|
 | [ComfyUI-Manager](https://github.com/Comfy-Org/ComfyUI-Manager) | Install, update and snapshot custom nodes and models. The first thing to add after ComfyUI itself. | 17k · 2.6k | 2026-12 | GPL-3.0 |
 | [ComfyUI Workflows (ZHO)](https://github.com/ZHO-ZHO-ZHO/ComfyUI-Workflows-ZHO) | A large Chinese-language collection of ready graphs across many models. | 8.0k · 739 | 2024-12 | GPL-3.0 |
@@ -50,7 +50,7 @@ Where AI video actually gets assembled: node graphs, wrapper nodes, and the Pyth
 
 ## Programmatic and hosted runtimes
 
-| Project | What it gives you | ⭐ / ⑂ | Updated | Licence |
+| Project | What it gives you | Stars / forks | Updated | Licence |
 |---|---|---|---|---|
 | [Gradio](https://github.com/gradio-app/gradio) | Quick web UI for a model you are testing. Most demo spaces are built with it. | 44k · 3.7k | 2026-12 | Apache-2.0 |
 | [ModelScope](https://github.com/modelscope/modelscope) | Model hub and inference wrappers, strongest for Chinese model releases. | 9.2k · 987 | 2026-11 | Apache-2.0 |
@@ -60,7 +60,7 @@ Where AI video actually gets assembled: node graphs, wrapper nodes, and the Pyth
 
 Pipelines where a model plans the edit and a renderer executes it. Read the licence and the cost before pointing one at a client project.
 
-| Project | What it gives you | ⭐ / ⑂ | Updated | Licence |
+| Project | What it gives you | Stars / forks | Updated | Licence |
 |---|---|---|---|---|
 | [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | 41 FFmpeg tools exposed to coding agents through a machine-readable contract and an MCP server. | 14k · 1.1k | 2026-12 | MIT |
 | [VideoAgent](https://github.com/HKUDS/VideoAgent) | An agentic framework that understands, edits and remakes video. | 2.2k · 269 | 2026-11 | MIT |
