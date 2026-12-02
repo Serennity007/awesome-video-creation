@@ -16,7 +16,8 @@ import {
   extractLinks,
   markdownFiles,
   readMarkdown,
-  rewriteStars,
+  rewriteMetrics,
+  rewriteSummary,
   starRows,
   validateStructure,
   writeIfChanged,
@@ -78,8 +79,8 @@ async function commandCheck() {
   log(`✓ all ${urls.length} links resolved`);
 }
 
-async function fetchStars(repo) {
-  const headers = { "user-agent": "awesome-video-creation-stars" };
+async function fetchRepoStats(repo) {
+  const headers = { "user-agent": "awesome-video-creation-refresh" };
   if (TOKEN) headers.authorization = `Bearer ${TOKEN}`;
   let lastError;
   for (let attempt = 0; attempt < 3; attempt += 1) {
@@ -96,7 +97,11 @@ async function fetchStars(repo) {
       if (!response.ok) throw new Error(`${repo}: HTTP ${response.status}`);
       const data = await response.json();
       if (typeof data.stargazers_count !== "number") throw new Error(`${repo}: no stargazers_count`);
-      return data.stargazers_count;
+      return {
+        stars: data.stargazers_count,
+        forks: data.forks_count ?? 0,
+        pushed: String(data.pushed_at ?? "").slice(0, 7),
+      };
     } catch (error) {
       lastError = error;
       await new Promise((resolve) => setTimeout(resolve, 600 * (attempt + 1)));
@@ -105,7 +110,7 @@ async function fetchStars(repo) {
   throw lastError;
 }
 
-async function commandStars() {
+async function commandRefresh() {
   const files = (await markdownFiles(ROOT)).filter((file) => file.startsWith("collections/"));
   const wanted = new Set();
   for (const file of files) {
@@ -115,13 +120,13 @@ async function commandStars() {
   if (!TOKEN) {
     log("! GITHUB_TOKEN is not set; the unauthenticated API allows 60 requests per hour.");
   }
-  log(`Fetching star counts for ${wanted.size} repositories…`);
+  log(`Fetching metadata for ${wanted.size} repositories…`);
 
-  const stars = new Map();
+  const stats = new Map();
   const errors = [];
   for (const repo of wanted) {
     try {
-      stars.set(repo, await fetchStars(repo));
+      stats.set(repo, await fetchRepoStats(repo));
     } catch (error) {
       errors.push(String(error.message ?? error));
     }
@@ -130,20 +135,22 @@ async function commandStars() {
   let totalChanged = 0;
   for (const file of files) {
     const before = await readMarkdown(ROOT, file);
-    const { markdown, changed, missing } = rewriteStars(before, stars);
-    if (missing.length > 0) log(`  ! ${file}: no star count for ${missing.join(", ")}`);
-    if (verbose && changed > 0) log(`  ${file}: ${changed} row(s) updated`);
-    if (!dryRun && (await writeIfChanged(path.join(ROOT, file), before, markdown))) {
-      totalChanged += changed;
-    } else if (dryRun) {
-      totalChanged += changed;
+    const rows = rewriteMetrics(before, stats);
+    const summary = rewriteSummary(rows.markdown, stats);
+    if (rows.missing.length > 0) log(`  ! ${file}: no metadata for ${rows.missing.join(", ")}`);
+    if (verbose && (rows.changed || summary.changed)) {
+      log(`  ${file}: ${rows.changed} row(s), summary ${summary.changed ? "updated" : "unchanged"}`);
+    }
+    totalChanged += rows.changed;
+    if (!dryRun) {
+      await writeIfChanged(path.join(ROOT, file), before, summary.markdown);
     }
   }
 
   log(`${dryRun ? "Would update" : "Updated"} ${totalChanged} row(s).`);
   for (const error of errors) log(`  ✗ ${error}`);
   if (errors.length > 0) fail(`${errors.length} repository lookup(s) failed`);
-  else if (dryRun) log("✓ star counts are current");
+  else if (dryRun) log("✓ metrics are current");
 }
 
 async function commandStructure() {
@@ -173,7 +180,8 @@ async function commandStats() {
 
 const commands = {
   check: commandCheck,
-  stars: commandStars,
+  refresh: commandRefresh,
+  stars: commandRefresh,
   structure: commandStructure,
   stats: commandStats,
   help: async () => {
@@ -182,7 +190,7 @@ const commands = {
         "awesome-video-creation maintenance",
         "",
         "  node scripts/awesome.mjs check       verify every external link",
-        "  node scripts/awesome.mjs stars       refresh the star columns",
+        "  node scripts/awesome.mjs refresh     refresh stars, forks and last-push dates",
         "  node scripts/awesome.mjs structure   validate tables and cross-links",
         "  node scripts/awesome.mjs stats       print per-page entry counts",
         "",

@@ -6,12 +6,14 @@ import os from "node:os";
 import path from "node:path";
 
 import {
-  applyStars,
+  applyMetrics,
   checkUrl,
   extractLinks,
   formatStars,
+  formatTotal,
   githubRepo,
-  rewriteStars,
+  rewriteMetrics,
+  rewriteSummary,
   validateStructure,
 } from "./lib/awesome.mjs";
 
@@ -27,42 +29,76 @@ test("formatStars keeps the columns stable", () => {
   assert.throws(() => formatStars(-1), TypeError);
 });
 
-test("applyStars rewrites the numeric cell and nothing else", () => {
-  const row = "| [Wan 2.2](https://github.com/Wan-Video/Wan2.2) | MoE | Apache-2.0 | 19k |";
+test("formatTotal handles the aggregate strip", () => {
+  assert.equal(formatTotal(950), "950");
+  assert.equal(formatTotal(1500), "1.5k");
+  assert.equal(formatTotal(880123), "880k");
+  assert.equal(formatTotal(1234567), "1.2M");
+});
+
+test("applyMetrics rewrites the metrics and updated cells only", () => {
+  const row =
+    "| [Wan 2.2](https://github.com/Wan-Video/Wan2.2) | MoE | 19k · 2.6k | 2026-09 | Apache-2.0 |";
   assert.equal(
-    applyStars(row, 19234),
-    "| [Wan 2.2](https://github.com/Wan-Video/Wan2.2) | MoE | Apache-2.0 | 19k |",
+    applyMetrics(row, { stars: 19234, forks: 2600, pushed: "2026-09" }),
+    "| [Wan 2.2](https://github.com/Wan-Video/Wan2.2) | MoE | 19k · 2.6k | 2026-09 | Apache-2.0 |",
   );
   assert.equal(
-    applyStars(row, 20000),
-    "| [Wan 2.2](https://github.com/Wan-Video/Wan2.2) | MoE | Apache-2.0 | 20k |",
+    applyMetrics(row, { stars: 20000, forks: 2700, pushed: "2026-10" }),
+    "| [Wan 2.2](https://github.com/Wan-Video/Wan2.2) | MoE | 20k · 2.7k | 2026-10 | Apache-2.0 |",
   );
 });
 
-test("applyStars leaves dated rows and prose rows alone", () => {
-  const dated = "| [List](https://github.com/x/y) | Papers | 5.9k | 2026-12 |";
-  assert.equal(applyStars(dated, 6000), "| [List](https://github.com/x/y) | Papers | 6.0k | 2026-12 |");
-  assert.equal(applyStars("not a table row", 100), "not a table row");
-  assert.equal(applyStars("| plain | text |", 100), "| plain | text |");
+test("applyMetrics leaves prose rows alone", () => {
+  const stats = { stars: 1, forks: 1, pushed: "2026-01" };
+  assert.equal(applyMetrics("not a table row", stats), "not a table row");
+  assert.equal(applyMetrics("| plain | text |", stats), "| plain | text |");
 });
 
-test("rewriteStars reports changed rows and unknown repositories", () => {
+test("rewriteMetrics reports changed rows and unknown repositories", () => {
   const doc = [
-    "| Tool | Stars |",
-    "|------|-------|",
-    "| [a](https://github.com/a/a) | 1.0k |",
-    "| [b](https://github.com/b/b) | 22 |",
+    "| Tool | What | Metrics | Updated | Licence |",
+    "|---|---|---|---|---|",
+    "| [a](https://github.com/a/a) | x | 1.0k · 10 | 2026-01 | MIT |",
+    "| [b](https://github.com/b/b) | x | 22 · 3 | 2024-01 | MIT |",
   ].join("\n");
-  const { markdown, changed, missing } = rewriteStars(
+  const { markdown, changed, missing } = rewriteMetrics(
     doc,
     new Map([
-      ["a/a", 1500],
-      ["c/c", 10],
+      ["a/a", { stars: 1500, forks: 20, pushed: "2026-05" }],
+      ["c/c", { stars: 10, forks: 1, pushed: "2026-01" }],
     ]),
   );
   assert.equal(changed, 1);
   assert.deepEqual(missing, ["b/b"]);
-  assert.match(markdown, /\| \[a\]\(https:\/\/github\.com\/a\/a\) \| 1\.5k \|/);
+  assert.match(markdown, /1\.5k · 20 \| 2026-05/);
+});
+
+test("rewriteSummary recomputes the aggregate block", () => {
+  const doc = [
+    "# Page",
+    "",
+    "<!-- metrics:start -->",
+    "**2 GitHub projects** · 1k stars combined · 10 forks · 50% pushed in the last 12 months.",
+    "",
+    "<sub>legend</sub>",
+    "<!-- metrics:end -->",
+    "",
+    "| Tool | What | Metrics | Updated | Licence |",
+    "|---|---|---|---|---|",
+    "| [a](https://github.com/a/a) | x | 1.0k · 10 | 2026-01 | MIT |",
+    "| [b](https://github.com/b/b) | x | 22 · 3 | 2024-01 | MIT |",
+  ].join("\n");
+  const { markdown, changed } = rewriteSummary(
+    doc,
+    new Map([
+      ["a/a", { stars: 1500, forks: 20, pushed: "2026-05" }],
+      ["b/b", { stars: 22, forks: 3, pushed: "2024-01" }],
+    ]),
+  );
+  assert.equal(changed, true);
+  assert.match(markdown, /\*\*2 GitHub projects\*\* · 1\.5k stars combined · 23 forks · 50% pushed/);
+  assert.match(markdown, /<sub>legend<\/sub>/);
 });
 
 test("extractLinks ignores relative paths and keeps line numbers", () => {

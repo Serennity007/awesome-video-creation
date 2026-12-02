@@ -19,6 +19,14 @@ export function formatStars(stars) {
   return `${Math.round(stars / 1000)}k`;
 }
 
+/** Compact form for aggregate totals: 880123 -> "880k", 1234567 -> "1.2M". */
+export function formatTotal(value) {
+  if (value >= 1_000_000) return `${(value / 1_000_000).toFixed(1)}M`;
+  if (value >= 10_000) return `${Math.round(value / 1000)}k`;
+  if (value >= 1000) return `${(value / 1000).toFixed(1)}k`;
+  return String(value);
+}
+
 /** Pull the GitHub repo slug out of a URL, or null when it is not a repo root. */
 export function githubRepo(url) {
   const match = GITHUB_REPO_RE.exec(url);
@@ -36,24 +44,34 @@ export function extractLinks(markdown) {
   return links;
 }
 
+const METRICS_RE = /^\s*[\d.]+k?\s*·\s*[\d.]+k?\s*$/;
+const UPDATED_RE = /^\s*\d{4}-\d{2}\s*$/;
+
 /**
- * Rewrite the numeric "stars" cell of a markdown table row.
- * Rows without a matching cell are returned untouched, which is what we want for
- * tables such as the curated lists where the last numeric cell is a date.
+ * Rewrite the "stars · forks" cell and the "updated" cell of a table row.
+ * Anything that does not look like those cells is left alone, so prose tables
+ * and the curated lists stay untouched.
  */
-export function applyStars(line, stars) {
+export function applyMetrics(line, { stars, forks, pushed }) {
   if (!line.trim().startsWith("|")) return line;
   const cells = line.split("|");
+  let metricsDone = stars === undefined;
+  let updatedDone = !pushed;
   for (let i = 1; i < cells.length - 1; i += 1) {
-    if (/^\s*\d+(?:\.\d+)?k?\s*$/.test(cells[i])) {
-      cells[i] = ` ${formatStars(stars)} `;
-      return cells.join("|");
+    if (!metricsDone && METRICS_RE.test(cells[i])) {
+      cells[i] = ` ${formatStars(stars)} · ${formatStars(forks)} `;
+      metricsDone = true;
+      continue;
+    }
+    if (!updatedDone && UPDATED_RE.test(cells[i])) {
+      cells[i] = ` ${pushed} `;
+      updatedDone = true;
     }
   }
-  return line;
+  return cells.join("|");
 }
 
-/** Build the row lookup used by the stars command. */
+/** Build the row lookup used by the refresh command. */
 export function starRows(markdown) {
   const rows = [];
   markdown.split(/\r?\n/).forEach((line, index) => {
@@ -67,26 +85,51 @@ export function starRows(markdown) {
   return rows;
 }
 
-/** Apply a repo -> stars map to a document and report whether anything changed. */
-export function rewriteStars(markdown, starsByRepo) {
+/** Apply a repo -> {stars, forks, pushed} map to a document. */
+export function rewriteMetrics(markdown, statsByRepo) {
   const lines = markdown.split(/\r?\n/);
   const rows = starRows(markdown);
   let changed = 0;
   const missing = [];
   for (const row of rows) {
-    const stars = starsByRepo.get(row.repo);
-    if (stars === undefined) {
+    const stats = statsByRepo.get(row.repo);
+    if (!stats) {
       missing.push(row.repo);
       continue;
     }
     const before = lines[row.index];
-    const after = applyStars(before, stars);
+    const after = applyMetrics(before, stats);
     if (after !== before) {
       lines[row.index] = after;
       changed += 1;
     }
   }
   return { markdown: lines.join("\n"), changed, missing };
+}
+
+/** Recompute the "N projects · X stars · Y forks · Z% active" summary block. */
+export function rewriteSummary(markdown, statsByRepo) {
+  const start = markdown.indexOf("<!-- metrics:start -->");
+  const end = markdown.indexOf("<!-- metrics:end -->");
+  if (start === -1 || end === -1) return { markdown, changed: false };
+
+  const repos = [...new Set(starRows(markdown).map((row) => row.repo))];
+  const stats = repos.map((repo) => statsByRepo.get(repo)).filter(Boolean);
+  if (stats.length === 0) return { markdown, changed: false };
+
+  const stars = stats.reduce((sum, item) => sum + item.stars, 0);
+  const forks = stats.reduce((sum, item) => sum + item.forks, 0);
+  const recent = stats.filter((item) => item.pushed >= "2025-12").length;
+  const percent = Math.round((100 * recent) / stats.length);
+  const summary =
+    `**${repos.length} GitHub projects** · ${formatTotal(stars)} stars combined · ` +
+    `${formatTotal(forks)} forks · ${percent}% pushed in the last 12 months.`;
+
+  const block = markdown.slice(start, end);
+  if (block.includes(summary)) return { markdown, changed: false };
+  const replaced = block.replace(/\*\*\d+ GitHub projects\*\*[^\n]*/, summary);
+  const next = markdown.slice(0, start) + replaced + markdown.slice(end);
+  return { markdown: next, changed: next !== markdown };
 }
 
 const RETRYABLE = new Set([429, 500, 502, 503, 504]);
