@@ -7,6 +7,7 @@ Fixes # (issue)
 ## Type of Change
 
 - [ ] New skill
+- [ ] New collection entry
 - [ ] Skill improvement
 - [ ] Bug fix
 - [ ] Documentation update
@@ -27,10 +28,20 @@ Please describe the changes in detail:
 - [ ] I have read the [CONTRIBUTING](CONTRIBUTING.md) guidelines
 - [ ] My changes follow the project's style guidelines
 - [ ] I have verified all links work
+- [ ] I have run `node scripts/awesome.mjs structure` and it passes
 - [ ] I have checked formatting renders correctly
 - [ ] I have added/updated the 中文版本 section (if applicable)
 - [ ] My changes generate no new warnings
 - [ ] Any new skill follows the standard structure (When to Use, Workflow, Tools, Templates, Pitfalls, Pro Tips, 中文版本)
+
+## For New Collection Entries
+
+- [ ] The link resolves and is the canonical project page
+- [ ] The row has a licence (`MIT`, `Apache-2.0`, `Custom`, ...)
+- [ ] The description says what the tool is for, not how popular it is
+- [ ] At least one honest limitation is noted where it matters
+- [ ] No affiliate, referral or tracking parameters
+- [ ] Added to exactly one page, with a cross-link if it spans categories
 
 ## For New Skills
 

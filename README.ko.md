@@ -66,6 +66,25 @@
 | [숏폼 전략](skills/publishing/short-form-strategy.md) | TikTok, Reels, YouTube Shorts를 위한 바이럴 숏폼 콘텐츠 제작 |
 | [다중 플랫폼 배포](skills/publishing/multi-platform-publishing.md) | 여러 플랫폼에 걸쳐 효율적인 영상 콘텐츠 배포 |
 
+## 컬렉션
+
+12개 페이지, 205개 링크를 직접 열어 확인하고 라이선스를 표기했습니다(영어). 전체 목록: [컬렉션](collections/README.md).
+
+| 컬렉션 | 용도 |
+|------|------|
+| [Awesome 목록](collections/awesome-lists.md) | 다른 목록 찾기 |
+| [오픈 웨이트 영상 모델](collections/ai-video-models.md) | 로컬 생성 |
+| [ComfyUI와 파이프라인](collections/comfyui-and-workflows.md) | 생성 자동화 |
+| [편집과 코드](collections/editing-and-code.md) | 편집기와 CLI 도구 |
+| [음성과 오디오](collections/voice-and-audio.md) | 내레이션과 음악 |
+| [아바타와 립싱크](collections/avatars-and-lipsync.md) | 사진을 말하게 하기 |
+| [자막과 더빙](collections/subtitles-and-dubbing.md) | 전사와 번역 |
+| [업스케일과 복원](collections/upscale-and-restore.md) | 소스 살리기 |
+| [데이터셋과 벤치마크](collections/datasets-and-benchmarks.md) | 순위 읽기 |
+| [무료 소재](collections/free-assets.md) | 영상·음악·폰트 |
+| [학습 자료](collections/learning.md) | 책과 채널 |
+| [시작용 스택](collections/starter-stacks.md) | 예산별 구성 |
+
 ## 사용 방법
 
 ### 시작하기

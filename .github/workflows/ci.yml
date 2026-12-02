@@ -46,6 +46,17 @@ jobs:
           fi
           echo "Found $count skill files. ✓"
 
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Test maintenance scripts
+        run: node scripts/awesome.test.mjs
+
+      - name: Validate collections, tables and cross-links
+        run: node scripts/awesome.mjs structure
+
       - name: Check README badges
         run: |
           if grep -q "Awesome" README.md; then

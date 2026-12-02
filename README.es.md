@@ -66,6 +66,25 @@ Ya seas un creador solitario, un pequeño equipo o parte de una organización m�
 | [Estrategia de formato corto](skills/publishing/short-form-strategy.md) | Crea contenido corto viral para TikTok, Reels y YouTube Shorts |
 | [Publicación multiplataforma](skills/publishing/multi-platform-publishing.md) | Distribuye contenido de video eficientemente en múltiples plataformas |
 
+## Colecciones
+
+12 páginas y 205 enlaces comprobados uno a uno, con su licencia (en inglés). Índice completo: [Colecciones](collections/README.md).
+
+| Colección | Para qué sirve |
+|------|------|
+| [Listas Awesome](collections/awesome-lists.md) | Encontrar otras listas |
+| [Modelos de vídeo abiertos](collections/ai-video-models.md) | Generar en local |
+| [ComfyUI y pipelines](collections/comfyui-and-workflows.md) | Automatizar la generación |
+| [Edición y código](collections/editing-and-code.md) | Editores y herramientas CLI |
+| [Voz y audio](collections/voice-and-audio.md) | Narración y música |
+| [Avatares y sincronización labial](collections/avatars-and-lipsync.md) | Hacer hablar una foto |
+| [Subtítulos y doblaje](collections/subtitles-and-dubbing.md) | Transcripción y traducción |
+| [Escalado y restauración](collections/upscale-and-restore.md) | Rescatar material |
+| [Datos y benchmarks](collections/datasets-and-benchmarks.md) | Leer clasificaciones |
+| [Recursos gratuitos](collections/free-assets.md) | Imagen, música, fuentes |
+| [Aprendizaje](collections/learning.md) | Libros y canales |
+| [Configuraciones iniciales](collections/starter-stacks.md) | Pilas por presupuesto |
+
 ## Cómo usar
 
 ### Primeros pasos

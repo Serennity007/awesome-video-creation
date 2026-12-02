@@ -66,6 +66,25 @@
 | [استراتيجية المحتوى القصير](skills/publishing/short-form-strategy.md) | إنشاء محتوى قصير يمكن أن ينتشر لـ TikTok وReels وYouTube Shorts |
 | [النشر متعدد المنصات](skills/publishing/multi-platform-publishing.md) | توزيع محتوى الفيديو بكفاءة عبر منصات متعددة |
 
+## المجموعات
+
+١٢ صفحة و٢٠٥ روابط فُحصت واحدة واحدة، مع ترخيص كل أداة (بالإنجليزية). الفهرس الكامل: [المجموعات](collections/README.md).
+
+| المجموعة | الفائدة |
+|------|------|
+| [قوائم Awesome](collections/awesome-lists.md) | العثور على قوائم أخرى |
+| [نماذج الفيديو المفتوحة](collections/ai-video-models.md) | التوليد محليًا |
+| [ComfyUI والخطوط](collections/comfyui-and-workflows.md) | أتمتة التوليد |
+| [المونتاج والكود](collections/editing-and-code.md) | برامج المونتاج وأدوات CLI |
+| [الصوت](collections/voice-and-audio.md) | التعليق والموسيقى |
+| [الصور الرمزية ومزامنة الشفاه](collections/avatars-and-lipsync.md) | تحريك صورة بالكلام |
+| [الترجمة والدبلجة](collections/subtitles-and-dubbing.md) | التفريغ والترجمة |
+| [التكبير والترميم](collections/upscale-and-restore.md) | إنقاذ المواد |
+| [البيانات والمعايير](collections/datasets-and-benchmarks.md) | قراءة التصنيفات |
+| [موارد مجانية](collections/free-assets.md) | صور وموسيقى وخطوط |
+| [التعلّم](collections/learning.md) | كتب وقنوات |
+| [حزم البداية](collections/starter-stacks.md) | إعدادات حسب الميزانية |
+
 ## كيفية الاستخدام
 
 ### البدء

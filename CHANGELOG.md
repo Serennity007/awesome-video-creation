@@ -5,6 +5,49 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.1.0] - 2026-12-02
+
+### Added
+
+#### Collections
+
+Twelve curated resource pages under `collections/`, about 200 entries and 205 verified links:
+
+- **Awesome lists** — the other lists worth following, with staleness marked
+- **Open-weight video models** — 17 models with licence and limitation notes
+- **ComfyUI and pipelines** — graphs, wrappers and the Python layer underneath
+- **Editing and code** — editors, FFmpeg utilities, Remotion, Manim
+- **Voice and audio** — TTS, cloning, music generation, mixing
+- **Avatars and lip sync** — talking heads plus the consent rules
+- **Subtitles and dubbing** — Whisper family, caption styling, localisation
+- **Upscaling and restoration** — upscalers, interpolation, face repair
+- **Datasets and benchmarks** — VBench, Panda-70M, how to read a leaderboard
+- **Free assets** — footage, music, SFX, fonts, icons and a licence cheat sheet
+- **Learning** — books, channels, courses and communities
+- **Starter stacks** — six opinionated toolchains by budget and role
+
+Each page carries a licence column, a "gotchas" section and cross-links back into the skills.
+
+#### Tooling
+
+- `scripts/awesome.mjs` with `check`, `stars`, `structure` and `stats` commands, plus `scripts/lib/awesome.mjs`
+- `scripts/awesome.test.mjs` — eight unit tests covering formatting, table rewriting, link checking and structure validation
+- `package.json` with npm scripts and no runtime dependencies
+- Nightly link-check workflow (`links.yml`) and weekly star-refresh workflow (`stars.yml`)
+- CI now runs the script tests and structural validation
+
+#### Documentation
+
+- README rebuilt as a hub: badges, quantified contents, reading paths, pipeline diagram, roadmap
+- `README.zh.md` fully rewritten to match
+- Collections section added to the other eight translations
+- CONTRIBUTING gained collection entry rules and maintenance script docs
+
+### Changed
+
+- Resource links now live in `collections/` instead of being implied inside the skills
+- Star counts are machine-maintained; the `⭐` columns are written by the refresh script
+
 ## [1.0.0] - 2026-08-18
 
 ### Added

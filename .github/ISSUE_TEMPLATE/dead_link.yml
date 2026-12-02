@@ -1,0 +1,43 @@
+name: Dead link
+description: Report a link in the collections that no longer resolves or points at the wrong thing
+title: "[Dead link] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for keeping the collections honest. The nightly link check catches 404s, but it cannot see region-locked pages, projects that moved, or a licence note that is simply wrong.
+  - type: input
+    id: url
+    attributes:
+      label: Link
+      placeholder: https://example.com
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: Where is it listed?
+      placeholder: collections/ai-video-models.md
+    validations:
+      required: true
+  - type: dropdown
+    id: state
+    attributes:
+      label: What is wrong?
+      options:
+        - 404 or gone
+        - Redirects to a different project
+        - Domain expired or parked
+        - Works, but the project is abandoned
+        - Licence note is wrong
+        - Wrong category or duplicate entry
+    validations:
+      required: true
+  - type: textarea
+    id: replacement
+    attributes:
+      label: Suggested replacement
+      description: Optional. A canonical URL, a successor project, or the correct licence.
+    validations:
+      required: false

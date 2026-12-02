@@ -66,6 +66,25 @@ Que vous soyez un créateur solo, une petite équipe ou une organisation plus im
 | [Stratégie Short-Form](skills/publishing/short-form-strategy.md) | Créer du contenu court viral pour TikTok, Reels et YouTube Shorts |
 | [Publication multiplateforme](skills/publishing/multi-platform-publishing.md) | Distribuer le contenu vidéo efficacement sur plusieurs plateformes |
 
+## Collections
+
+12 pages, 205 liens vérifiés un par un, chacun avec sa licence (en anglais). Index complet : [Collections](collections/README.md).
+
+| Collection | À quoi ça sert |
+|------|------|
+| [Listes Awesome](collections/awesome-lists.md) | Trouver d'autres listes |
+| [Modèles vidéo ouverts](collections/ai-video-models.md) | Générer en local |
+| [ComfyUI et pipelines](collections/comfyui-and-workflows.md) | Automatiser la génération |
+| [Montage et code](collections/editing-and-code.md) | Monteurs et outils CLI |
+| [Voix et audio](collections/voice-and-audio.md) | Narration et musique |
+| [Avatars et synchro labiale](collections/avatars-and-lipsync.md) | Faire parler une photo |
+| [Sous-titres et doublage](collections/subtitles-and-dubbing.md) | Transcription et traduction |
+| [Agrandissement et restauration](collections/upscale-and-restore.md) | Sauver des rushes |
+| [Jeux de données et benchmarks](collections/datasets-and-benchmarks.md) | Lire les classements |
+| [Ressources gratuites](collections/free-assets.md) | Images, musique, polices |
+| [Apprentissage](collections/learning.md) | Livres et chaînes |
+| [Stacks de départ](collections/starter-stacks.md) | Configurations par budget |
+
 ## Comment utiliser
 
 ### Pour commencer
