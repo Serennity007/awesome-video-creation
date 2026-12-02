@@ -48,20 +48,19 @@ const UPDATED_RE = /^\s*\d{4}-\d{2}\s*$/;
 const NUMBER_CELL_RE = /^\s*[\d.]+\s*k?\s*$/i;
 
 /**
- * Rewrite the stars, forks and updated cells of a table row.
- * Metric tables end with `| stars | forks | updated | licence |`, so the cells are
+ * Rewrite the stars and updated cells of a table row.
+ * Metric tables end with `| stars | updated | licence |`, so the cells are
  * addressed from the right. Anything that does not match stays untouched.
  */
 export function applyMetrics(line, { stars, forks, pushed }) {
   if (!line.trim().startsWith("|")) return line;
   const cells = line.split("|");
   const n = cells.length;
-  if (n < 8) return line;
+  if (n < 7) return line;
   const updatedCell = cells[n - 3];
   if (!UPDATED_RE.test(updatedCell)) return line;
-  if (!NUMBER_CELL_RE.test(cells[n - 5]) || !NUMBER_CELL_RE.test(cells[n - 4])) return line;
-  cells[n - 5] = ` ${formatStars(stars)} `;
-  cells[n - 4] = ` ${formatStars(forks)} `;
+  if (!NUMBER_CELL_RE.test(cells[n - 4])) return line;
+  cells[n - 4] = ` ${formatStars(stars)} `;
   cells[n - 3] = ` ${pushed} `;
   return cells.join("|");
 }

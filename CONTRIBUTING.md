@@ -87,7 +87,7 @@ The `collections/` pages are the resource layer: one row per tool, model, datase
 | Name | Link text is the project name, URL is the canonical repository or site — no tracking parameters |
 | What it does | One sentence. Say what it is *for*, not how popular it is |
 | Watch out for / Best for | One honest limitation. "Not maintained since 2024" is a valid entry |
-| ⭐ / ⑂ | Stars and forks. Do not edit by hand — `node scripts/awesome.mjs refresh` writes this column |
+| Stars | Do not edit by hand — `node scripts/awesome.mjs refresh` writes this column and the fork totals in the page summary |
 | Updated | Last push as `YYYY-MM`, also written by the refresh command |
 | Licence | SPDX identifier (`MIT`, `Apache-2.0`, `GPL-3.0`); `Custom` when the repo ships its own terms |
 

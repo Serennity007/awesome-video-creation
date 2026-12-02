@@ -23,7 +23,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 | Upscaling and restoration | 10 | 22 |
 | Datasets and benchmarks | 7 | 16 |
 
-**Metrics on every row.** Tables now carry `⭐ / ⑂` (stars and forks), `Updated` (last push) and the licence. Each page opens with a summary strip — project count, combined stars, combined forks and the share pushed in the last 12 months. Across the collections: 3.5M stars, 394k forks.
+**Metrics on every row.** Tables now carry a star count, an `Updated` month (last push) and the licence. Each page opens with a summary strip — project count, combined stars, combined forks and the share pushed in the last 12 months. Across the collections: 3.5M stars, 394k forks.
 
 **Catalogue additions** include HunyuanVideo-1.5, MAGI-1, Helios, Latte, Goku, ConsisID, StreamDiffusionV2, FastVideo, ViMax; the ComfyUI extension layer (KJNodes, GGUF, VideoHelperSuite, Impact Pack, AnimateDiff-Evolved, LTXVideo nodes); ffmpeg.wasm, vmaf, Shutter Encoder, GyroFlow, OBS WebSocket; VoiceStudio, Qwen3-TTS, OmniVoice, KittenTTS, YuE, VoiceCraft, LuxTTS, Ultimate Vocal Remover; Duix-Avatar, AnimateAnyone, MultiTalk, PersonaLive, V-Express, MusePose, FreeMoCap; VideoLingo, SmartSub, FunASR, sherpa-onnx, pyannote, WhisperLiveKit; Waifu2x-Extension-GUI, RIFE, DAIN, FLAVR; OpenVid-1M, DOVER, DVQA.
 

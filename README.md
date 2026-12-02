@@ -92,7 +92,7 @@ Fifteen standalone guides. Same structure throughout: when to use, workflow, too
 
 ## Collections
 
-Twelve pages, 349 verified links. Every entry carries stars, forks, a last-push date and a licence.
+Twelve pages, 349 verified links. Every entry carries a star count, a last-push month and a licence; every page leads with combined totals.
 
 | Collection | Use it for | Entries |
 |------------|-----------|---------|

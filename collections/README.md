@@ -23,7 +23,7 @@ If the [skills](../README.md#skills) teach the workflow, these pages supply the 
 | [Learning](learning.md) | Books, channels, courses and communities that teach craft, not buttons | 13 |
 | [Starter stacks](starter-stacks.md) | Six ready-made toolchains, from zero-budget to small agency | 6 stacks |
 
-**276 GitHub projects · 3.5M stars combined · 394k forks · 349 verified links**, plus cross-links into the skills. Every row carries stars, forks, a last-push date and a licence.
+**276 GitHub projects · 3.5M stars combined · 394k forks · 349 verified links**, plus cross-links into the skills. Every row carries a star count, a last-push month and a licence, and every page leads with combined totals.
 
 ## Reading paths
 

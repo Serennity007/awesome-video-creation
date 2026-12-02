@@ -38,14 +38,14 @@ test("formatTotal handles the aggregate strip", () => {
 
 test("applyMetrics rewrites the metrics and updated cells only", () => {
   const row =
-    "| [Wan 2.2](https://github.com/Wan-Video/Wan2.2) | MoE | 19k | 2.6k | 2026-09 | Apache-2.0 |";
+    "| [Wan 2.2](https://github.com/Wan-Video/Wan2.2) | MoE | 19k | 2026-09 | Apache-2.0 |";
   assert.equal(
     applyMetrics(row, { stars: 19234, forks: 2600, pushed: "2026-09" }),
-    "| [Wan 2.2](https://github.com/Wan-Video/Wan2.2) | MoE | 19k | 2.6k | 2026-09 | Apache-2.0 |",
+    "| [Wan 2.2](https://github.com/Wan-Video/Wan2.2) | MoE | 19k | 2026-09 | Apache-2.0 |",
   );
   assert.equal(
     applyMetrics(row, { stars: 20000, forks: 2700, pushed: "2026-10" }),
-    "| [Wan 2.2](https://github.com/Wan-Video/Wan2.2) | MoE | 20k | 2.7k | 2026-10 | Apache-2.0 |",
+    "| [Wan 2.2](https://github.com/Wan-Video/Wan2.2) | MoE | 20k | 2026-10 | Apache-2.0 |",
   );
 });
 
@@ -57,10 +57,10 @@ test("applyMetrics leaves prose rows alone", () => {
 
 test("rewriteMetrics reports changed rows and unknown repositories", () => {
   const doc = [
-    "| Tool | What | Stars | Forks | Updated | Licence |",
-    "|---|---|---|---|---|---|",
-    "| [a](https://github.com/a/a) | x | 1.0k | 10 | 2026-01 | MIT |",
-    "| [b](https://github.com/b/b) | x | 22 | 3 | 2024-01 | MIT |",
+    "| Tool | What | Stars | Updated | Licence |",
+    "|---|---|---|---|---|",
+    "| [a](https://github.com/a/a) | x | 1.0k | 2026-01 | MIT |",
+    "| [b](https://github.com/b/b) | x | 22 | 2024-01 | MIT |",
   ].join("\n");
   const { markdown, changed, missing } = rewriteMetrics(
     doc,
@@ -71,7 +71,7 @@ test("rewriteMetrics reports changed rows and unknown repositories", () => {
   );
   assert.equal(changed, 1);
   assert.deepEqual(missing, ["b/b"]);
-  assert.match(markdown, /1\.5k \| 20 \| 2026-05/);
+  assert.match(markdown, /1\.5k \| 2026-05/);
 });
 
 test("rewriteSummary recomputes the aggregate block", () => {
@@ -84,10 +84,10 @@ test("rewriteSummary recomputes the aggregate block", () => {
     "<sub>legend</sub>",
     "<!-- metrics:end -->",
     "",
-    "| Tool | What | Stars | Forks | Updated | Licence |",
-    "|---|---|---|---|---|---|",
-    "| [a](https://github.com/a/a) | x | 1.0k | 10 | 2026-01 | MIT |",
-    "| [b](https://github.com/b/b) | x | 22 | 3 | 2024-01 | MIT |",
+    "| Tool | What | Stars | Updated | Licence |",
+    "|---|---|---|---|---|",
+    "| [a](https://github.com/a/a) | x | 1.0k | 2026-01 | MIT |",
+    "| [b](https://github.com/b/b) | x | 22 | 2024-01 | MIT |",
   ].join("\n");
   const { markdown, changed } = rewriteSummary(
     doc,
