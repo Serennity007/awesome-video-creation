@@ -5,6 +5,34 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.2.0] - 2026-12-03
+
+### Added
+
+**More of everything.** The collections grow from 205 to 349 verified links and 276 GitHub projects:
+
+| Page | Before | After |
+|------|--------|-------|
+| Awesome lists | 19 | 32 |
+| Open-weight video models | 17 | 29 |
+| ComfyUI and pipelines | 15 | 35 |
+| Editing and code | 26 | 38 |
+| Voice and audio | 28 | 45 |
+| Avatars and lip sync | 17 | 35 |
+| Subtitles and dubbing | 11 | 28 |
+| Upscaling and restoration | 10 | 22 |
+| Datasets and benchmarks | 7 | 16 |
+
+**Metrics on every row.** Tables now carry `⭐ / ⑂` (stars and forks), `Updated` (last push) and the licence. Each page opens with a summary strip — project count, combined stars, combined forks and the share pushed in the last 12 months. Across the collections: 3.5M stars, 394k forks.
+
+**Catalogue additions** include HunyuanVideo-1.5, MAGI-1, Helios, Latte, Goku, ConsisID, StreamDiffusionV2, FastVideo, ViMax; the ComfyUI extension layer (KJNodes, GGUF, VideoHelperSuite, Impact Pack, AnimateDiff-Evolved, LTXVideo nodes); ffmpeg.wasm, vmaf, Shutter Encoder, GyroFlow, OBS WebSocket; VoiceStudio, Qwen3-TTS, OmniVoice, KittenTTS, YuE, VoiceCraft, LuxTTS, Ultimate Vocal Remover; Duix-Avatar, AnimateAnyone, MultiTalk, PersonaLive, V-Express, MusePose, FreeMoCap; VideoLingo, SmartSub, FunASR, sherpa-onnx, pyannote, WhisperLiveKit; Waifu2x-Extension-GUI, RIFE, DAIN, FLAVR; OpenVid-1M, DOVER, DVQA.
+
+### Changed
+
+- `scripts/awesome.mjs stars` becomes `refresh`: it now rewrites stars, forks, last-push dates and the summary strip
+- Weekly workflow renamed to `metrics.yml`
+- README and the collections index report the new totals
+
 ## [1.1.0] - 2026-12-02
 
 ### Added

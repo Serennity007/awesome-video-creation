@@ -14,7 +14,7 @@
 [![License](https://img.shields.io/github/license/Serennity007/awesome-video-creation?style=flat-square)](LICENSE)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
 
-**15 production skills. 12 curated collections. 205 verified resources.**
+**15 production skills. 12 curated collections. 349 verified links, 276 repos, 3.5M stars.**
 Everything between "I have an idea" and "the video is published" — written as workflows you can follow, not another link dump.
 
 ## What's inside
@@ -23,7 +23,7 @@ Everything between "I have an idea" and "the video is published" — written as 
 |-------|--------------|-------|
 | **Skills** | Step-by-step guides with workflow, tools, templates and pitfalls | 15 |
 | **Collections** | Licence-tagged maps of models, editors, voices, assets and datasets | 12 |
-| **Resources** | Individual tools, models and libraries, each opened and verified | 205 |
+| **Resources** | Tools, models and libraries, each opened, licence-tagged and measured | 349 |
 | **Languages** | Full README translations | 10 |
 
 ## Start here
@@ -92,19 +92,19 @@ Fifteen standalone guides. Same structure throughout: when to use, workflow, too
 
 ## Collections
 
-Twelve pages, 205 verified links, every one opened and every licence tagged.
+Twelve pages, 349 verified links. Every entry carries stars, forks, a last-push date and a licence.
 
 | Collection | Use it for | Entries |
 |------------|-----------|---------|
-| [Awesome lists](collections/awesome-lists.md) | The other lists worth following, with staleness marked | 19 |
-| [Open-weight video models](collections/ai-video-models.md) | Wan, Hunyuan, LTX, Open-Sora and friends | 17 |
-| [ComfyUI and pipelines](collections/comfyui-and-workflows.md) | Graphs, wrappers and the Python layer underneath | 15 |
-| [Editing and code](collections/editing-and-code.md) | Editors, FFmpeg utilities, Remotion and Manim | 26 |
-| [Voice and audio](collections/voice-and-audio.md) | TTS, voice cloning, music generation, mixing | 28 |
-| [Avatars and lip sync](collections/avatars-and-lipsync.md) | Talking heads, plus the consent rules | 17 |
-| [Subtitles and dubbing](collections/subtitles-and-dubbing.md) | Whisper, caption styling, localisation | 11 |
-| [Upscaling and restoration](collections/upscale-and-restore.md) | Real-ESRGAN, interpolation, face repair | 10 |
-| [Datasets and benchmarks](collections/datasets-and-benchmarks.md) | VBench, Panda-70M and how to read a leaderboard | 7 |
+| [Awesome lists](collections/awesome-lists.md) | The other lists worth following, with staleness marked | 32 |
+| [Open-weight video models](collections/ai-video-models.md) | Wan, Hunyuan, LTX, Open-Sora and friends | 29 |
+| [ComfyUI and pipelines](collections/comfyui-and-workflows.md) | Graphs, wrappers and the Python layer underneath | 35 |
+| [Editing and code](collections/editing-and-code.md) | Editors, FFmpeg utilities, Remotion and Manim | 38 |
+| [Voice and audio](collections/voice-and-audio.md) | TTS, voice cloning, music generation, mixing | 45 |
+| [Avatars and lip sync](collections/avatars-and-lipsync.md) | Talking heads, plus the consent rules | 35 |
+| [Subtitles and dubbing](collections/subtitles-and-dubbing.md) | Whisper, caption styling, localisation | 28 |
+| [Upscaling and restoration](collections/upscale-and-restore.md) | Real-ESRGAN, interpolation, face repair | 22 |
+| [Datasets and benchmarks](collections/datasets-and-benchmarks.md) | VBench, Panda-70M and how to read a leaderboard | 16 |
 | [Free assets](collections/free-assets.md) | Footage, music, SFX, fonts and licences | 32 |
 | [Learning](collections/learning.md) | Books, channels and courses that teach craft | 13 |
 | [Starter stacks](collections/starter-stacks.md) | Six ready-made toolchains by budget and role | 6 stacks |
@@ -113,7 +113,7 @@ Twelve pages, 205 verified links, every one opened and every licence tagged.
 
 Most video "awesome lists" are scraped link dumps. This one makes three commitments:
 
-- **Every link is checked.** GitHub metadata comes from the API; every other URL is fetched by [`scripts/awesome.mjs`](scripts/awesome.mjs) on a nightly schedule. Dead links are removed, not left to rot.
+- **Every link is checked, every number is measured.** Stars, forks and last-push dates come from the GitHub API; other URLs are fetched nightly by [`scripts/awesome.mjs`](scripts/awesome.mjs). Dead links get removed, not left to rot.
 - **Every entry says what it is bad at.** The "watch out for" and "gotchas" notes are written from use, not from marketing pages.
 - **No affiliate links, no vendor placement.** Nothing in this repository is paid for.
 
@@ -170,7 +170,7 @@ Before opening a PR:
 
 ```bash
 node scripts/awesome.mjs check   # every link must resolve
-node scripts/awesome.mjs stars   # refresh the star columns
+node scripts/awesome.mjs refresh # stars, forks and last-push dates
 ```
 
 ## License

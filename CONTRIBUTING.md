@@ -87,8 +87,9 @@ The `collections/` pages are the resource layer: one row per tool, model, datase
 | Name | Link text is the project name, URL is the canonical repository or site — no tracking parameters |
 | What it does | One sentence. Say what it is *for*, not how popular it is |
 | Watch out for / Best for | One honest limitation. "Not maintained since 2024" is a valid entry |
+| ⭐ / ⑂ | Stars and forks. Do not edit by hand — `node scripts/awesome.mjs refresh` writes this column |
+| Updated | Last push as `YYYY-MM`, also written by the refresh command |
 | Licence | SPDX identifier (`MIT`, `Apache-2.0`, `GPL-3.0`); `Custom` when the repo ships its own terms |
-| Stars | Do not edit by hand — `node scripts/awesome.mjs stars` writes this column |
 
 Rules that reviewers will apply:
 
@@ -100,12 +101,12 @@ Rules that reviewers will apply:
 
 ### Maintenance Scripts
 
-Everything that can be checked mechanically is checked by `scripts/awesome.mjs`. It has no dependencies, so a plain Node 20 install is enough.
+Everything that can be checked mechanically is checked by `scripts/awesome.mjs`. It has no dependencies, so a plain Node 20 install is enough. The refresh command rewrites the metrics cells, the `Updated` dates and the summary block at the top of each page.
 
 ```bash
 node scripts/awesome.mjs structure   # tables, cross-links, duplicate rows
 node scripts/awesome.mjs check       # every external link
-node scripts/awesome.mjs stars       # refresh the star columns
+node scripts/awesome.mjs refresh     # stars, forks and last-push dates
 node scripts/awesome.test.mjs        # unit tests for the scripts themselves
 ```
 
