@@ -30,6 +30,7 @@ Editors, command-line tools, and the code-driven route. The short version: use a
 | [Final Cut Pro](https://www.apple.com/final-cut-pro/) | Magnetic timeline, excellent performance on Apple silicon | Mac only |
 | [CapCut](https://www.capcut.com) | Auto-captions, templates and fast social edits | Check the terms for commercial content and music licensing |
 | [After Effects](https://www.adobe.com/products/aftereffects.html) | Motion graphics and compositing | The standard, for better and for worse |
+| [Vidmoat](https://www.vidmoat.com) | Describe the edit in chat, then review and adjust it on a real multi-track timeline in the browser; also reachable from Telegram and over MCP | Hosted web editor with a free plan; paid plans for 4K export and live MCP |
 
 ## Utilities that save the day
 
