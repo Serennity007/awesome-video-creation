@@ -25,7 +25,7 @@ Two things to know before you click:
 | [Awesome-LLMs-for-Video-Understanding](https://github.com/yoloytang/Awesome-LLMs-for-Video-Understanding) | Video-language models, papers and datasets. | 3.3k | 2026-12 | Custom |
 | [awesome-video-generation](https://github.com/AlonzoLeeeooo/awesome-video-generation) | Video generation studies organised by task, with a paper table you can lift for a literature review. | 797 | 2026-12 | MIT |
 | [Awesome-Controllable-Video-Generation](https://github.com/mayuelala/Awesome-Controllable-Video-Generation) | Control signals for video generation: pose, depth, camera, layout. | 783 | 2026-07 | Custom |
-| [awesome-text-to-video](https://github.com/jianzhnie/awesome-text-to-video) | Long-running survey of text-to-video work, plus the original survey paper. Good historical map. | 761 | 2026-12 | Apache-2.0 |
+| [awesome-text-to-video](https://github.com/jianzhnie/awesome-text-to-video) | Long-running survey of text-to-video work, plus the original survey paper. Good historical map. | 762 | 2026-12 | Apache-2.0 |
 | [video-generation-survey](https://github.com/yzhang2016/video-generation-survey) | A survey repository that keeps the paper list current. | 735 | 2026-12 | Custom |
 | [Awesome-Text-to-Video-Generation](https://github.com/soraw-si/Awesome-Text-to-Video-Generation) | T2V and I2V in one list. Shorter than the two above, easier to skim. | 261 | 2026-11 | Custom |
 | [Video Generation Post-Training](https://github.com/people-robots/Awesome-Video-Generation-Post-Training) | The TMLR survey on post-training and alignment, with papers, datasets and benchmarks kept current. | 216 | 2026-11 | MIT |
@@ -34,9 +34,9 @@ Two things to know before you click:
 
 | List | What you get | Stars | Updated | Licence |
 |---|---|---|---|---|
-| [awesome-talking-head-generation](https://github.com/harlanhong/awesome-talking-head-generation) | Audio-driven talking head papers, grouped by method family. | 1.9k | 2026-11 | Custom |
+| [awesome-talking-head-generation](https://github.com/harlanhong/awesome-talking-head-generation) | Audio-driven talking head papers, grouped by method family. | 2.0k | 2026-11 | Custom |
 | [Awesome-Talking-Head-Synthesis](https://github.com/Kedreamix/Awesome-Talking-Head-Synthesis) | Same territory, larger and better annotated; includes datasets and metrics. | 1.6k | 2026-12 | MIT |
-| [awesome_talking_face_generation](https://github.com/YunjinPark/awesome_talking_face_generation) | Older but still useful for pre-2024 baselines. | 833 | 2025-11 | Custom |
+| [awesome_talking_face_generation](https://github.com/YunjinPark/awesome_talking_face_generation) | Older but still useful for pre-2024 baselines. | 832 | 2025-11 | Custom |
 
 ## Editing, animation and code
 
@@ -52,10 +52,10 @@ Two things to know before you click:
 |---|---|---|---|---|
 | [awesome-whisper](https://github.com/sindresorhus/awesome-whisper) | Everything around Whisper: forks, wrappers, apps. | 2.4k | 2026-09 | CC0-1.0 |
 | [awesome-diarization](https://github.com/wq2012/awesome-diarization) | Speaker diarisation papers, libraries and datasets. | 1.9k | 2026-10 | Apache-2.0 |
-| [awesome-ai-voice](https://github.com/wildminder/awesome-ai-voice) | Voice cloning and TTS tools, one line each. | 583 | 2026-11 | MIT |
-| [awesome-ai-music-generation](https://github.com/Curated-Awesome-Lists/awesome-ai-music-generation) | Music generation models and services. | 515 | 2026-09 | Apache-2.0 |
+| [awesome-ai-voice](https://github.com/wildminder/awesome-ai-voice) | Voice cloning and TTS tools, one line each. | 584 | 2026-12 | MIT |
+| [awesome-ai-music-generation](https://github.com/Curated-Awesome-Lists/awesome-ai-music-generation) | Music generation models and services. | 516 | 2026-09 | Apache-2.0 |
 | [Awesome-Speaker-Diarization](https://github.com/DongKeon/Awesome-Speaker-Diarization) | A second, more recent diarisation index. | 375 | 2026-03 | Custom |
-| [Awesome-Music-Generation](https://github.com/shaopengw/Awesome-Music-Generation) | Music generation models and papers, with a companion project page. | 166 | 2025-03 | MIT |
+| [Awesome-Music-Generation](https://github.com/shaopengw/Awesome-Music-Generation) | Music generation models and papers, with a companion project page. | 167 | 2025-03 | MIT |
 
 ## Datasets
 

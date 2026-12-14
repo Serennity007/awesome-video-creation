@@ -5,7 +5,7 @@
 Narration, music and repair. Audio is the cheapest place to gain perceived quality and the most common place to lose it: a viewer forgives soft focus, not a hum, a plosive or a bad room.
 
 <!-- metrics:start -->
-**45 GitHub projects** · 888k stars combined · 103k forks · 78% pushed in the last 12 months.
+**45 GitHub projects** · 891k stars combined · 103k forks · 78% pushed in the last 12 months.
 
 <sub>**Updated** = last push · `Custom` = the repo ships its own licence. Tables are ordered by stars, not by preference. Metrics refresh weekly via [scripts/awesome.mjs](../scripts/awesome.mjs).</sub>
 <!-- metrics:end -->
@@ -14,7 +14,7 @@ Narration, music and repair. Audio is the cheapest place to gain perceived quali
 
 | Tool | Best for | Stars | Updated | Licence |
 |---|---|---|---|---|
-| [VoiceStudio](https://github.com/debpalash/VoiceStudio) | A local ElevenLabs alternative: cloning, voice design and dubbing in one desktop app. | 126k | 2026-12 | AGPL-3.0 |
+| [VoiceStudio](https://github.com/debpalash/VoiceStudio) | A local ElevenLabs alternative: cloning, voice design and dubbing in one desktop app. | 128k | 2026-12 | AGPL-3.0 |
 | [GPT-SoVITS](https://github.com/bilibili/GPT-SoVITS) | Few-shot cloning from about a minute of audio, with a large Chinese-language community and a WebUI. | 65k | 2026-11 | MIT |
 | [Real-Time-Voice-Cloning](https://github.com/CorentinJ/Real-Time-Voice-Cloning) | The 2019 demo that made cloning mainstream. Legacy, but the reference for latency. | 60k | 2026-03 | Custom |
 | [VibeVoice](https://github.com/microsoft/VibeVoice) | Long-form, multi-speaker speech — the closest open option to a two-host podcast in one pass. | 58k | 2026-10 | MIT |
@@ -36,13 +36,13 @@ Narration, music and repair. Audio is the cheapest place to gain perceived quali
 | [Kokoro](https://github.com/hexgrad/kokoro) | 82M parameters, runs fast on CPU, Apache licensed. The practical choice for bulk narration. | 11k | 2025-08 | Apache-2.0 |
 | [Amphion](https://github.com/open-mmlab/Amphion) | Toolkit covering TTS, singing voice, music and audio generation in one repo. | 10k | 2026-03 | MIT |
 | [VoiceCraft](https://github.com/jasonppy/VoiceCraft) | Speech editing and zero-shot TTS: change one word without re-recording. | 8.6k | 2026-05 | Custom |
-| [MeloTTS](https://github.com/myshell-ai/MeloTTS) | Fast multilingual TTS with a simple Python API. Good for prototyping. | 7.8k | 2024-12 | MIT |
+| [MeloTTS](https://github.com/myshell-ai/MeloTTS) | Fast multilingual TTS with a simple Python API. Good for prototyping. | 7.7k | 2024-12 | MIT |
 | [piper1-gpl](https://github.com/OHF-Voice/piper1-gpl) | The maintained successor to piper: same speed, current packaging. | 6.6k | 2026-12 | GPL-3.0 |
 | [silero-models](https://github.com/snakers4/silero-models) | Small, fast TTS models that run on CPU and ship in many products. | 6.3k | 2026-10 | Custom |
 | [LuxTTS](https://github.com/ysharma3501/LuxTTS) | Very fast cloning, aimed at bulk narration. | 5.6k | 2026-06 | Apache-2.0 |
 | [MOSS-TTS-Nano](https://github.com/OpenMOSS/MOSS-TTS-Nano) | 100M parameters, real-time CPU inference, 48 kHz output. | 4.8k | 2026-11 | Apache-2.0 |
 | [WhisperSpeech](https://github.com/WhisperSpeech/WhisperSpeech) | TTS built by inverting Whisper, with a clean training path. | 4.7k | 2025-12 | MIT |
-| [RealtimeTTS](https://github.com/KoljaB/RealtimeTTS) | Streaming TTS with low latency, for live agents and captions. | 4.1k | 2026-11 | Apache-2.0 |
+| [RealtimeTTS](https://github.com/KoljaB/RealtimeTTS) | Streaming TTS with low latency, for live agents and captions. | 4.1k | 2026-12 | Apache-2.0 |
 | [MisoTTS](https://github.com/MisoLabsAI/MisoTTS) | An 8B emotive TTS model for expressive narration. | 3.3k | 2026-06 | Custom |
 | [marytts](https://github.com/marytts/marytts) | The old Java workhorse. Still useful for offline, low-resource locales. | 2.6k | 2025-01 | Custom |
 | [pyttsx3](https://github.com/nateshmbhat/pyttsx3) | Offline system TTS from Python. Ugly, reliable, zero setup. | 2.5k | 2026-10 | MPL-2.0 |
@@ -60,10 +60,10 @@ Narration, music and repair. Audio is the cheapest place to gain perceived quali
 |---|---|---|---|---|
 | [ultimatevocalremovergui](https://github.com/Anjok07/ultimatevocalremovergui) | Stem separation: vocals, drums, bass. The practical first step of any remix. | 28k | 2026-12 | MIT |
 | [AudioCraft / MusicGen](https://github.com/facebookresearch/audiocraft) | Meta's music and audio generation library; MusicGen is still the reference baseline. | 24k | 2026-03 | MIT |
-| [ACE-Step 1.5](https://github.com/ACE-Music/ACE-Step-1.5) | Local music generation that runs on Mac, AMD, Intel and CUDA. The most practical open model for background beds. | 16k | 2026-11 | MIT |
+| [ACE-Step 1.5](https://github.com/ACE-Music/ACE-Step-1.5) | Local music generation that runs on Mac, AMD, Intel and CUDA. The most practical open model for background beds. | 16k | 2026-12 | MIT |
 | [YuE](https://github.com/multimodal-art-projection/YuE) | Music generation with symbolic planning, covers and agentic editing. | 14k | 2026-11 | Apache-2.0 |
 | [ace-step-ui](https://github.com/fspecii/ace-step-ui) | A Suno-style interface for ACE-Step, if you want a GUI. | 5.3k | 2026-06 | Custom |
-| [ACE-Step](https://github.com/ACE-Music/ACE-Step) | Earlier release with more community checkpoints. | 5.2k | 2026-02 | Apache-2.0 |
+| [ACE-Step](https://github.com/ACE-Music/ACE-Step) | Earlier release with more community checkpoints. | 5.2k | 2026-12 | Apache-2.0 |
 | [stable-audio-tools](https://github.com/Stability-AI/stable-audio-tools) | Conditional audio generation, including Stable Audio Open. | 3.9k | 2026-11 | MIT |
 | [suno-api](https://github.com/gcui-art/suno-api) | Call Suno programmatically from agents, with the caveats that implies. | 3.3k | 2026-03 | LGPL-3.0 |
 | [AudioLDM2](https://github.com/haoheliu/AudioLDM2) | Text-to-audio and text-to-music with a research-first codebase. | 2.7k | 2024-09 | Custom |

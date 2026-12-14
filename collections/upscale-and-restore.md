@@ -5,7 +5,7 @@
 Making old, small or noisy footage usable. The honest framing: upscaling makes video look sharper, not more detailed. If the information was never captured, these tools invent something plausible — which is fine for texture and disastrous for faces in a documentary.
 
 <!-- metrics:start -->
-**22 GitHub projects** · 239k stars combined · 26k forks · 32% pushed in the last 12 months.
+**22 GitHub projects** · 240k stars combined · 26k forks · 32% pushed in the last 12 months.
 
 <sub>**Updated** = last push · `Custom` = the repo ships its own licence. Tables are ordered by stars, not by preference. Metrics refresh weekly via [scripts/awesome.mjs](../scripts/awesome.mjs).</sub>
 <!-- metrics:end -->

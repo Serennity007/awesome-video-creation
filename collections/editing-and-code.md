@@ -5,7 +5,7 @@
 Editors, command-line tools, and the code-driven route. The short version: use a real NLE for anything you have to feel your way through, and use code for anything you have to do a hundred times.
 
 <!-- metrics:start -->
-**38 GitHub projects** · 997k stars combined · 104k forks · 95% pushed in the last 12 months.
+**38 GitHub projects** · 1000k stars combined · 104k forks · 95% pushed in the last 12 months.
 
 <sub>**Updated** = last push · `Custom` = the repo ships its own licence. Tables are ordered by stars, not by preference. Metrics refresh weekly via [scripts/awesome.mjs](../scripts/awesome.mjs).</sub>
 <!-- metrics:end -->
@@ -15,7 +15,7 @@ Editors, command-line tools, and the code-driven route. The short version: use a
 | Tool | What it does | Stars | Updated | Licence |
 |---|---|---|---|---|
 | [OpenCut](https://github.com/OpenCut-app/OpenCut) | Open-source CapCut alternative: timeline editing in the browser or as a desktop app. Young project, fast-moving. | 100k | 2026-09 | MIT |
-| [Blender](https://github.com/blender/blender) | Video Sequencer plus full 3D, compositing and motion tracking. The one tool that covers everything if you learn it. | 23k | 2026-12 | Custom |
+| [Blender](https://github.com/blender/blender) | Video Sequencer plus full 3D, compositing and motion tracking. The one tool that covers everything if you learn it. | 24k | 2026-12 | Custom |
 | [Shotcut](https://github.com/mltframework/shotcut) | Cross-platform editor from the MLT author. Fewer features than Kdenlive, fewer surprises. | 16k | 2026-12 | GPL-3.0 |
 | [OpenShot](https://github.com/OpenShot/openshot-qt) | Simple editor with a friendly learning curve. Good for first cuts, not for dense timelines. | 6.9k | 2026-12 | Custom |
 | [Kdenlive](https://github.com/KDE/kdenlive) | Full timeline editor on MLT. The most complete open-source NLE for long-form work. | 6.3k | 2026-12 | GPL-3.0 |
@@ -35,14 +35,14 @@ Editors, command-line tools, and the code-driven route. The short version: use a
 
 | Tool | What it does | Stars | Updated | Licence |
 |---|---|---|---|---|
-| [yt-dlp](https://github.com/yt-dlp/yt-dlp) | Download and archive video from hundreds of sites. For research and your own uploads. | 215k | 2026-12 | Unlicense |
+| [yt-dlp](https://github.com/yt-dlp/yt-dlp) | Download and archive video from hundreds of sites. For research and your own uploads. | 216k | 2026-12 | Unlicense |
 | [FFmpeg](https://github.com/FFmpeg/FFmpeg) | Encode, decode, cut, concat, filter, extract frames. Everything else is a wrapper around this. | 69k | 2026-12 | Custom |
 | [LosslessCut](https://github.com/mifi/lossless-cut) | Cut without re-encoding. The fastest way to trim a 20 GB screen recording. | 47k | 2026-12 | GPL-2.0 |
 | [HandBrake](https://github.com/HandBrake/HandBrake) | Reliable transcoding presets for delivery. | 25k | 2026-12 | Custom |
 | [ffmpeg.wasm](https://github.com/ffmpegwasm/ffmpeg.wasm) | FFmpeg in the browser, no server round-trip. Slower than native, and worth it for uploads. | 18k | 2026-09 | MIT |
 | [ffmpeg-libav-tutorial](https://github.com/leandromoreira/ffmpeg-libav-tutorial) | The best explanation of containers, codecs and transmuxing for people who use FFmpeg daily. | 11k | 2026-06 | BSD-3-Clause |
 | [ffmpeg-python](https://github.com/kkroening/ffmpeg-python) | Python bindings with filter-graph support. The least painful way to script FFmpeg. | 11k | 2024-08 | Apache-2.0 |
-| [gyroflow](https://github.com/gyroflow/gyroflow) | Stabilisation using gyroscope data from the camera or a phone. | 9.8k | 2026-12 | GPL-3.0 |
+| [gyroflow](https://github.com/gyroflow/gyroflow) | Stabilisation using gyroscope data from the camera or a phone. | 9.9k | 2026-12 | GPL-3.0 |
 | [FFmpegFreeUI](https://github.com/Lake1059/FFmpegFreeUI) | A Chinese-language FFmpeg front-end aimed at people who just need to compress something. | 8.6k | 2026-12 | MIT |
 | [auto-editor](https://github.com/WyattBlue/auto-editor) | Removes silence and dead air automatically. Great for talking-head first passes. | 6.4k | 2026-12 | Unlicense |
 | [vmaf](https://github.com/Netflix/vmaf) | Perceptual quality scoring. Use it to prove an encode did not get worse. | 5.7k | 2026-12 | Custom |

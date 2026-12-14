@@ -24,7 +24,7 @@ Turning a photo or a clip into a talking person. This is the highest-risk catego
 | [Sonic](https://github.com/jixiaozhong/Sonic) | Portrait plus audio → portrait animation with global audio perception. | 3.3k | 2026-12 | Custom |
 | [EasyVtuber](https://github.com/yuyuyzl/EasyVtuber) | A VTuber setup built on talking-head-anime 3. | 3.1k | 2026-02 | MIT |
 | [V-Express](https://github.com/tencent-ailab/V-Express) | Talking head controlled by a reference image, audio and sequence of poses. | 2.4k | 2025-01 | Custom |
-| [digital-human-koubo](https://github.com/andyhuo520/digital-human-koubo) | One photo to a talking presenter, with editing presets for social formats. | 2.3k | 2026-10 | MIT |
+| [digital-human-koubo](https://github.com/andyhuo520/digital-human-koubo) | One photo to a talking presenter, with editing presets for social formats. | 2.4k | 2026-10 | MIT |
 | [TalkingHead](https://github.com/met4citizen/TalkingHead) | JavaScript 3D avatars with real-time lip sync in the browser. | 1.7k | 2026-11 | MIT |
 | [player](https://github.com/livliv-dev/player) | A 2.5D character player with lip sync and webcam tracking. | 1.8k | 2026-12 | Apache-2.0 |
 | [LAM](https://github.com/aigc3d/LAM) | One photo → animatable 3D Gaussian head you can drive in real time. | 1.1k | 2026-06 | Apache-2.0 |
@@ -36,15 +36,15 @@ Turning a photo or a clip into a talking person. This is the highest-risk catego
 | Tool | Best for | Stars | Updated | Licence |
 |---|---|---|---|---|
 | [Wav2Lip](https://github.com/Rudrabha/Wav2Lip) | The 2020 baseline. Fast, well understood, visibly dated. | 13k | 2025-06 | Custom |
-| [InfiniteTalk](https://github.com/MeiGen-AI/InfiniteTalk) | Unlimited-length talking video from a still or an existing clip. | 8.5k | 2026-05 | Apache-2.0 |
+| [InfiniteTalk](https://github.com/MeiGen-AI/InfiniteTalk) | Unlimited-length talking video from a still or an existing clip. | 8.6k | 2026-05 | Apache-2.0 |
 | [VideoReTalking](https://github.com/OpenTalker/video-retalking) | Lip sync plus expression and face enhancement for wild footage. | 7.3k | 2024-08 | Apache-2.0 |
 | [MuseTalk](https://github.com/TMElyralab/MuseTalk) | Real-time lip sync with latent inpainting; good for long takes. | 7.2k | 2026-11 | MIT |
 | [LatentSync](https://github.com/bytedance/LatentSync) | Diffusion-based lip sync that handles difficult angles and lighting better than the older GANs. | 6.4k | 2025-06 | Apache-2.0 |
-| [MultiTalk](https://github.com/MeiGen-AI/MultiTalk) | Multi-person conversational video from audio, not just a single face. | 3.0k | 2026-05 | Apache-2.0 |
+| [MultiTalk](https://github.com/MeiGen-AI/MultiTalk) | Multi-person conversational video from audio, not just a single face. | 3.1k | 2026-05 | Apache-2.0 |
 | [rhubarb-lip-sync](https://github.com/DanielSWolf/rhubarb-lip-sync) | 2D mouth shapes from audio for animation. Boring, and the tool animators actually use. | 2.9k | 2026-12 | Custom |
 | [uLipSync](https://github.com/hecomi/uLipSync) | Unity lip sync from microphone or audio clips. | 1.7k | 2026-01 | MIT |
 | [SyncTalk](https://github.com/ZiqiaoPeng/SyncTalk) | Synchronised 3D-consistent talking head with head and shoulder motion. | 1.6k | 2025-09 | Custom |
-| [ditto-talkinghead](https://github.com/antgroup/ditto-talkinghead) | Real-time streaming talking head from Ant Group. | 943 | 2025-11 | Apache-2.0 |
+| [ditto-talkinghead](https://github.com/antgroup/ditto-talkinghead) | Real-time streaming talking head from Ant Group. | 946 | 2025-11 | Apache-2.0 |
 
 ## Face swap and reenactment
 
@@ -54,7 +54,7 @@ Turning a photo or a clip into a talking person. This is the highest-risk catego
 | [DeepFaceLab](https://github.com/iperov/DeepFaceLab) | The historical standard for deepfake training. Archived, but its documentation is still the best explanation of the workflow. | 19k | 2024-11 | GPL-3.0 |
 | [freemocap](https://github.com/freemocap/freemocap) | Free full-body motion capture from webcams. | 11k | 2026-12 | AGPL-3.0 |
 | [EasyMocap](https://github.com/zju3dv/EasyMocap) | Markerless multi-view motion capture. | 5.0k | 2026-09 | Custom |
-| [toyxyz_RGBMocap](https://github.com/toyxyz/toyxyz_RGBMocap) | Windows-native RGB mocap with retargeting and FBX export. | 5.2k | 2026-12 | Custom |
+| [toyxyz_RGBMocap](https://github.com/toyxyz/toyxyz_RGBMocap) | Windows-native RGB mocap with retargeting and FBX export. | 5.3k | 2026-12 | Custom |
 | [SysMocap](https://github.com/xianfei/SysMocap) | Real-time motion capture driving a 3D character, no suit. | 3.3k | 2026-12 | MPL-2.0 |
 | [MusePose](https://github.com/TMElyralab/MusePose) | Pose-driven image-to-video for virtual humans. | 2.7k | 2025-03 | Custom |
 | [MimicMotion](https://github.com/Tencent/MimicMotion) | Motion transfer with confidence-aware pose guidance. | 2.7k | 2025-11 | Custom |

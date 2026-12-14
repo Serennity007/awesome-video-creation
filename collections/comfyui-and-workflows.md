@@ -5,7 +5,7 @@
 Where AI video actually gets assembled: node graphs, wrapper nodes, and the Python layers underneath them. If you only install one thing from this repository, install ComfyUI and learn the graph model — most open video models ship a ComfyUI workflow before they ship a usable CLI.
 
 <!-- metrics:start -->
-**35 GitHub projects** · 369k stars combined · 46k forks · 80% pushed in the last 12 months.
+**35 GitHub projects** · 370k stars combined · 46k forks · 80% pushed in the last 12 months.
 
 <sub>**Updated** = last push · `Custom` = the repo ships its own licence. Tables are ordered by stars, not by preference. Metrics refresh weekly via [scripts/awesome.mjs](../scripts/awesome.mjs).</sub>
 <!-- metrics:end -->
@@ -16,7 +16,7 @@ Where AI video actually gets assembled: node graphs, wrapper nodes, and the Pyth
 |---|---|---|---|---|
 | [ComfyUI](https://github.com/Comfy-Org/ComfyUI) | Node-graph execution for diffusion models, with video model support, API mode and a huge custom-node ecosystem. | 151k | 2026-12 | GPL-3.0 |
 | [diffusers](https://github.com/huggingface/diffusers) | The reference Python library. If a model has no ComfyUI node yet, this is how you run it. | 35k | 2026-12 | Apache-2.0 |
-| [DiffSynth-Studio](https://github.com/modelscope/DiffSynth-Studio) | Scriptable pipelines for video, image and audio models, including LoRA training and long-video tricks. | 13k | 2026-12 | Apache-2.0 |
+| [DiffSynth-Studio](https://github.com/modelscope/DiffSynth-Studio) | Scriptable pipelines for video, image and audio models, including LoRA training and long-video tricks. | 14k | 2026-12 | Apache-2.0 |
 | [VideoSys](https://github.com/NUS-HPC-AI-Lab/VideoSys) | Inference system with memory and attention optimisations for video diffusion. | 2.0k | 2025-08 | Apache-2.0 |
 
 ## ComfyUI layers
@@ -62,8 +62,8 @@ Pipelines where a model plans the edit and a renderer executes it. Read the lice
 
 | Project | What it gives you | Stars | Updated | Licence |
 |---|---|---|---|---|
-| [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | 41 FFmpeg tools exposed to coding agents through a machine-readable contract and an MCP server. | 16k | 2026-12 | MIT |
-| [VideoAgent](https://github.com/HKUDS/VideoAgent) | An agentic framework that understands, edits and remakes video. | 2.2k | 2026-11 | MIT |
+| [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | 41 FFmpeg tools exposed to coding agents through a machine-readable contract and an MCP server. | 17k | 2026-12 | MIT |
+| [VideoAgent](https://github.com/HKUDS/VideoAgent) | An agentic framework that understands, edits and remakes video. | 2.2k | 2026-12 | MIT |
 | [BaoCut](https://github.com/JimLiu/baocut) | Transcribes, subtitles, translates and cuts on an editable timeline, with an agent driving the edit. | 2.0k | 2026-12 | Custom |
 | [agent](https://github.com/diffusionstudio/agent) | Agent layer for the diffusion studio editor. | 305 | 2025-02 | MIT |
 

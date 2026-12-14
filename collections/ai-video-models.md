@@ -7,7 +7,7 @@ Text-to-video and image-to-video models you can download, run and fine-tune. Thi
 Star counts refresh weekly. Licences come from each repository; `Custom` means the repo ships its own terms, which you need to read before shipping anything commercial.
 
 <!-- metrics:start -->
-**28 GitHub projects** · 238k stars combined · 29k forks · 68% pushed in the last 12 months.
+**28 GitHub projects** · 239k stars combined · 29k forks · 68% pushed in the last 12 months.
 
 <sub>**Updated** = last push · `Custom` = the repo ships its own licence. Tables are ordered by stars, not by preference. Metrics refresh weekly via [scripts/awesome.mjs](../scripts/awesome.mjs).</sub>
 <!-- metrics:end -->
@@ -51,8 +51,8 @@ Star counts refresh weekly. Licences come from each repository; `Custom` means t
 | [HunyuanVideo-I2V](https://github.com/Tencent-Hunyuan/HunyuanVideo-I2V) | Image-to-video with conditioning controls; good for animating a still you already like. | Same licence constraints as the base model. | 1.9k | 2026-04 | Custom |
 | [dreamtalk](https://github.com/ali-vilab/dreamtalk) | Audio-driven talking head generation from Alibaba. | 1.8k · 216 | 1.8k | 2024-01 | MIT |
 | [Show-1](https://github.com/showlab/Show-1) | Hybrid pixel and latent diffusion for text-to-video. | 1.1k · 58 | 1.1k | 2025-09 | Custom |
-| [ConsisID](https://github.com/PKU-YuanGroup/ConsisID) | Identity-preserving text-to-video: keeps the same face across shots. | 866 · 48 | 866 | 2026-04 | Apache-2.0 |
-| [StreamDiffusionV2](https://github.com/chenfengxu714/StreamDiffusionV2) | Streaming diffusion for interactive, frame-by-frame generation. | 600 · 68 | 607 | 2026-09 | Apache-2.0 |
+| [ConsisID](https://github.com/PKU-YuanGroup/ConsisID) | Identity-preserving text-to-video: keeps the same face across shots. | 866 · 48 | 867 | 2026-04 | Apache-2.0 |
+| [StreamDiffusionV2](https://github.com/chenfengxu714/StreamDiffusionV2) | Streaming diffusion for interactive, frame-by-frame generation. | 600 · 68 | 608 | 2026-09 | Apache-2.0 |
 
 ## Choosing one
 

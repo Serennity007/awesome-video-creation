@@ -30,11 +30,11 @@ The [VBench project page](https://vchitect.github.io/VBench-project/) keeps the 
 | Resource | What you get | Stars | Updated | Licence |
 |---|---|---|---|---|
 | [Awesome-Video-Datasets](https://github.com/xiaobai1217/Awesome-Video-Datasets) | Index of video datasets by task, from action recognition to captioning. | 1.7k | 2023-03 | Custom |
-| [Panda-70M](https://github.com/snap-research/Panda-70M) | 70 million video-caption pairs built with cross-modality teachers, plus tooling. | 709 | 2024-10 | Custom |
+| [Panda-70M](https://github.com/snap-research/Panda-70M) | 70 million video-caption pairs built with cross-modality teachers, plus tooling. | 708 | 2024-10 | Custom |
 | [webvid](https://github.com/m-bain/webvid) | The WebVid tooling. The dataset itself was withdrawn, but the pipeline still teaches the trade-offs. | 691 | 2024-08 | Custom |
 | [video2dataset](https://github.com/iejMac/video2dataset) | Turn a list of video URLs into a training dataset at scale. | 672 | 2024-07 | MIT |
 | [OpenVid-1M](https://github.com/NJU-PCALab/OpenVid-1M) | A million high-quality video-text pairs with a reproducible filter. | 487 | 2025-05 | Custom |
-| [Video-Dataset-Loading-Pytorch](https://github.com/RaivoKoot/Video-Dataset-Loading-Pytorch) | Dataloaders that do not run out of memory. Unglamorous and essential. | 473 | 2023-01 | BSD-2-Clause |
+| [Video-Dataset-Loading-Pytorch](https://github.com/RaivoKoot/Video-Dataset-Loading-Pytorch) | Dataloaders that do not run out of memory. Unglamorous and essential. | 474 | 2023-01 | BSD-2-Clause |
 | [CelebV-Text](https://github.com/celebv-text/CelebV-Text) | Large-scale facial video-text dataset for talking-head work. | 409 | 2024-01 | Custom |
 | [Video Generation Post-Training list](https://github.com/people-robots/Awesome-Video-Generation-Post-Training) | Papers, datasets and benchmarks for post-training and alignment. | 216 | 2026-11 | MIT |
 | [Hugging Face Datasets](https://huggingface.co/datasets) | Where most video datasets actually end up being hosted and versioned. | — | — | Platform |

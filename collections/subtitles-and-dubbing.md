@@ -5,7 +5,7 @@
 Transcription, caption styling, translation and localisation. Whisper made transcription a solved-ish problem; deciding how many characters a viewer can read per second is still craft.
 
 <!-- metrics:start -->
-**28 GitHub projects** · 461k stars combined · 49k forks · 86% pushed in the last 12 months.
+**28 GitHub projects** · 462k stars combined · 49k forks · 86% pushed in the last 12 months.
 
 <sub>**Updated** = last push · `Custom` = the repo ships its own licence. Tables are ordered by stars, not by preference. Metrics refresh weekly via [scripts/awesome.mjs](../scripts/awesome.mjs).</sub>
 <!-- metrics:end -->
@@ -16,7 +16,7 @@ Transcription, caption styling, translation and localisation. Whisper made trans
 |---|---|---|---|---|
 | [Whisper](https://github.com/openai/whisper) | The reference implementation. Use it to produce honest baseline transcripts. | 115k | 2026-08 | MIT |
 | [whisper.cpp](https://github.com/ggml-org/whisper.cpp) | CPU and Apple-silicon transcription with no Python. Ideal for batch jobs on a laptop. | 56k | 2026-12 | MIT |
-| [faster-whisper](https://github.com/SYSTRAN/faster-whisper) | CTranslate2 port: several times faster than the reference at the same accuracy. | 27k | 2026-11 | MIT |
+| [faster-whisper](https://github.com/SYSTRAN/faster-whisper) | CTranslate2 port: several times faster than the reference at the same accuracy. | 28k | 2026-11 | MIT |
 | [WhisperX](https://github.com/m-bain/whisperX) | Word-level timestamps and speaker diarisation. What you want for karaoke-style captions or multi-speaker edits. | 27k | 2026-11 | BSD-2-Clause |
 | [Buzz](https://github.com/chidiwilliams/buzz) | Desktop app around Whisper, with translation and a timeline view. | 23k | 2026-12 | MIT |
 | [FunASR](https://github.com/modelscope/FunASR) | Training and inference toolkit with VAD, punctuation and diarisation. | 21k | 2026-12 | MIT |
@@ -48,9 +48,9 @@ Transcription, caption styling, translation and localisation. Whisper made trans
 | [pyVideoTrans](https://github.com/jianchang512/pyvideotrans) | End-to-end video translation: transcribe, translate, synthesise speech, embed subtitles. | 20k | 2026-12 | GPL-3.0 |
 | [YouDub Desktop](https://github.com/liuzhao1225/YouDub-Desktop) | Localisation pipeline for YouTube and Bilibili, with voice cloning and audio mixing. | 6.0k | 2026-12 | Apache-2.0 |
 | [Linly-Dubbing](https://github.com/Kedreamix/Linly-Dubbing) | Chinese-first dubbing: ASR, translation, TTS and mixing. | 3.4k | 2025-03 | Apache-2.0 |
-| [Translate-Subtitle-File](https://github.com/1c7/Translate-Subtitle-File) | Subtitle translation with LLM backends and desktop apps. | 2.6k | 2026-11 | Custom |
+| [Translate-Subtitle-File](https://github.com/1c7/Translate-Subtitle-File) | Subtitle translation with LLM backends and desktop apps. | 2.6k | 2026-12 | Custom |
 | [Auto-Synced-Translated-Dubs](https://github.com/ThioJoe/Auto-Synced-Translated-Dubs) | Translated dubs that keep the original timing. | 1.8k | 2026-05 | AGPL-3.0 |
-| [subtitle-translator-electron](https://github.com/gnehs/subtitle-translator-electron) | Electron app for LLM-based subtitle translation. | 1.7k | 2026-10 | MIT |
+| [subtitle-translator-electron](https://github.com/gnehs/subtitle-translator-electron) | Electron app for LLM-based subtitle translation. | 1.7k | 2026-12 | MIT |
 
 For the voice side of dubbing, see [Voice and audio](voice-and-audio.md). For lip-synced dubbing, see [Avatars and lip sync](avatars-and-lipsync.md).
 
