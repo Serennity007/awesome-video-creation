@@ -67,6 +67,7 @@ Turning a photo or a clip into a talking person. This is the highest-risk catego
 | [HeyGen](https://www.heygen.com) | Fast avatar video with decent lip sync and a large stock-avatar library | Paid tiers |
 | [Synthesia](https://www.synthesia.io) | Corporate presenters, templates and enterprise compliance | Paid tiers |
 | [D-ID](https://www.d-id.com) | Photo-to-talking-head API for product integrations | Paid tiers |
+| [SpokesX](https://www.spokesx.com) | Brand workspaces, reusable AIGC spokesperson actors, upfront credit quotes and pre-publish approval gates | Paid tiers (free planning tools at /tools) |
 
 Hosted platforms are the pragmatic choice when you need consent records, audit trails and a support contract. Self-hosting is cheaper and worse at all three.
 
