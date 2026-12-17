@@ -67,6 +67,7 @@ Turning a photo or a clip into a talking person. This is the highest-risk catego
 | [HeyGen](https://www.heygen.com) | Fast avatar video with decent lip sync and a large stock-avatar library | Paid tiers |
 | [Synthesia](https://www.synthesia.io) | Corporate presenters, templates and enterprise compliance | Paid tiers |
 | [D-ID](https://www.d-id.com) | Photo-to-talking-head API for product integrations | Paid tiers |
+| [Magic Hour](https://magichour.ai/products/lip-sync) | Browser-based lip sync, talking photos, and AI video/audio workflows with a REST API and SDKs | Free tier / Paid tiers |
 
 Hosted platforms are the pragmatic choice when you need consent records, audit trails and a support contract. Self-hosting is cheaper and worse at all three.
 
