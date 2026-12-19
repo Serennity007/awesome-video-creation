@@ -50,6 +50,7 @@ Editors, command-line tools, and the code-driven route. The short version: use a
 | [OpenTimelineIO](https://github.com/AcademySoftwareFoundation/OpenTimelineIO) | Interchange format and API for timelines, so tools stop losing your cuts. | 2.2k | 2026-12 | Apache-2.0 |
 | [MLT](https://github.com/mltframework/mlt) | The multimedia framework behind Kdenlive and Shotcut. | 1.9k | 2026-12 | LGPL-2.1 |
 | [vid.stab](https://github.com/georgmartius/vid.stab) | The classic video stabiliser library, still used inside other tools. | 1.0k | 2026-08 | Custom |
+- [aiclip](https://clippingaifree.com/) — Free browser-local long-video clipper turning MP4/WebM/MOV into 9:16 Shorts/Reels/TikTok clips with audio-peak detection, drag-to-reframe, no watermark, and copy-ready FFmpeg batch commands.
 
 ## Capture
 
