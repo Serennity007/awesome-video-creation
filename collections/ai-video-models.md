@@ -7,7 +7,7 @@ Text-to-video and image-to-video models you can download, run and fine-tune. Thi
 Star counts refresh weekly. Licences come from each repository; `Custom` means the repo ships its own terms, which you need to read before shipping anything commercial.
 
 <!-- metrics:start -->
-**28 GitHub projects** · 239k stars combined · 29k forks · 68% pushed in the last 12 months.
+**28 GitHub projects** · 240k stars combined · 29k forks · 68% pushed in the last 12 months.
 
 <sub>**Updated** = last push · `Custom` = the repo ships its own licence. Tables are ordered by stars, not by preference. Metrics refresh weekly via [scripts/awesome.mjs](../scripts/awesome.mjs).</sub>
 <!-- metrics:end -->
@@ -29,9 +29,9 @@ Star counts refresh weekly. Licences come from each repository; `Custom` means t
 | [Stable Video Diffusion](https://github.com/Stability-AI/generative-models) | Image-to-video with a permissive licence and wide tooling support. | Dated quality; the repository is no longer actively developed. | 27k | 2025-12 | MIT |
 | [Wan 2.2](https://github.com/Wan-Video/Wan2.2) | The strongest open family right now: text-to-video, image-to-video, MoE checkpoints for different budgets. | README benchmarks are self-reported; 720p clips still take minutes on consumer cards. | 20k | 2026-09 | Apache-2.0 |
 | [Wan 2.1](https://github.com/Wan-Video/Wan2.1) | The earlier release, still the base for most ComfyUI workflows and LoRAs. | Superseded by 2.2 for new work. | 18k | 2026-03 | Apache-2.0 |
-| [FramePack](https://github.com/lllyasviel/FramePack) | Long video generation on small GPUs by keeping a fixed-size context. | Very slow on CPU; the trade-off is memory, not time. | 17k | 2025-10 | Apache-2.0 |
+| [FramePack](https://github.com/lllyasviel/FramePack) | Long video generation on small GPUs by keeping a fixed-size context. | Very slow on CPU; the trade-off is memory, not time. | 18k | 2025-10 | Apache-2.0 |
 | [CogVideoX](https://github.com/zai-org/CogVideo) | Reliable 5-second generations and a large body of fine-tunes and ComfyUI support. | Short clips, limited camera control. | 13k | 2025-11 | Apache-2.0 |
-| [ViMax](https://github.com/HKUDS/ViMax) | Agentic video generation: director, screenwriter and generator in one pipeline. | 13k · 2.0k | 13k | 2026-12 | MIT |
+| [ViMax](https://github.com/HKUDS/ViMax) | Agentic video generation: director, screenwriter and generator in one pipeline. | 13k · 2.0k | 14k | 2026-12 | MIT |
 | [HunyuanVideo](https://github.com/Tencent-Hunyuan/HunyuanVideo) | Cinematic motion and prompt adherence from a 13B model, with an active ecosystem. | Heavy. The community licence has territorial and scale conditions. | 13k | 2026-10 | Custom |
 | [AnimateDiff](https://github.com/guoyww/AnimateDiff) | The original motion-module trick: animate any Stable Diffusion 1.5 checkpoint. | Legacy stack. Use it for stylistic animation, not realism. | 12k | 2024-07 | Apache-2.0 |
 | [Open-Sora-Plan](https://github.com/PKU-YuanGroup/Open-Sora-Plan) | Aggressive reproduction of the Sora recipe with frequent checkpoints and good docs. | Checkpoint-to-checkpoint quality varies a lot. | 12k | 2026-11 | MIT |
@@ -52,7 +52,7 @@ Star counts refresh weekly. Licences come from each repository; `Custom` means t
 | [dreamtalk](https://github.com/ali-vilab/dreamtalk) | Audio-driven talking head generation from Alibaba. | 1.8k · 216 | 1.8k | 2024-01 | MIT |
 | [Show-1](https://github.com/showlab/Show-1) | Hybrid pixel and latent diffusion for text-to-video. | 1.1k · 58 | 1.1k | 2025-09 | Custom |
 | [ConsisID](https://github.com/PKU-YuanGroup/ConsisID) | Identity-preserving text-to-video: keeps the same face across shots. | 866 · 48 | 867 | 2026-04 | Apache-2.0 |
-| [StreamDiffusionV2](https://github.com/chenfengxu714/StreamDiffusionV2) | Streaming diffusion for interactive, frame-by-frame generation. | 600 · 68 | 608 | 2026-09 | Apache-2.0 |
+| [StreamDiffusionV2](https://github.com/chenfengxu714/StreamDiffusionV2) | Streaming diffusion for interactive, frame-by-frame generation. | 600 · 68 | 610 | 2026-09 | Apache-2.0 |
 
 ## Choosing one
 

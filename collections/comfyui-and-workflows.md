@@ -5,7 +5,7 @@
 Where AI video actually gets assembled: node graphs, wrapper nodes, and the Python layers underneath them. If you only install one thing from this repository, install ComfyUI and learn the graph model — most open video models ship a ComfyUI workflow before they ship a usable CLI.
 
 <!-- metrics:start -->
-**35 GitHub projects** · 370k stars combined · 46k forks · 80% pushed in the last 12 months.
+**35 GitHub projects** · 373k stars combined · 47k forks · 80% pushed in the last 12 months.
 
 <sub>**Updated** = last push · `Custom` = the repo ships its own licence. Tables are ordered by stars, not by preference. Metrics refresh weekly via [scripts/awesome.mjs](../scripts/awesome.mjs).</sub>
 <!-- metrics:end -->
@@ -14,7 +14,7 @@ Where AI video actually gets assembled: node graphs, wrapper nodes, and the Pyth
 
 | Project | What it gives you | Stars | Updated | Licence |
 |---|---|---|---|---|
-| [ComfyUI](https://github.com/Comfy-Org/ComfyUI) | Node-graph execution for diffusion models, with video model support, API mode and a huge custom-node ecosystem. | 151k | 2026-12 | GPL-3.0 |
+| [ComfyUI](https://github.com/Comfy-Org/ComfyUI) | Node-graph execution for diffusion models, with video model support, API mode and a huge custom-node ecosystem. | 152k | 2026-12 | GPL-3.0 |
 | [diffusers](https://github.com/huggingface/diffusers) | The reference Python library. If a model has no ComfyUI node yet, this is how you run it. | 35k | 2026-12 | Apache-2.0 |
 | [DiffSynth-Studio](https://github.com/modelscope/DiffSynth-Studio) | Scriptable pipelines for video, image and audio models, including LoRA training and long-video tricks. | 14k | 2026-12 | Apache-2.0 |
 | [VideoSys](https://github.com/NUS-HPC-AI-Lab/VideoSys) | Inference system with memory and attention optimisations for video diffusion. | 2.0k | 2025-08 | Apache-2.0 |
@@ -26,22 +26,22 @@ Where AI video actually gets assembled: node graphs, wrapper nodes, and the Pyth
 | [ComfyUI-Manager](https://github.com/Comfy-Org/ComfyUI-Manager) | Install, update and snapshot custom nodes and models. The first thing to add after ComfyUI itself. | 17k | 2026-12 | GPL-3.0 |
 | [ComfyUI Workflows (ZHO)](https://github.com/ZHO-ZHO-ZHO/ComfyUI-Workflows-ZHO) | A large Chinese-language collection of ready graphs across many models. | 8.0k | 2024-12 | GPL-3.0 |
 | [ComfyUI-WanVideoWrapper](https://github.com/kijai/ComfyUI-WanVideoWrapper) | Wan 2.1/2.2 nodes with the options the core repo doesn't expose. | 6.9k | 2026-11 | Apache-2.0 |
-| [ComfyUI_examples](https://github.com/comfyanonymous/ComfyUI_examples) | Official example graphs, including video models. Good reference when a downloaded workflow fails. | 4.7k | 2025-11 | Custom |
-| [comfyui_controlnet_aux](https://github.com/Fannovel16/comfyui_controlnet_aux) | Preprocessors for ControlNet: depth, pose, lineart and friends. | 4.3k | 2026-11 | Apache-2.0 |
-| [ComfyUI-GGUF](https://github.com/city96/ComfyUI-GGUF) | Run quantised models on cards that would otherwise be too small. | 4.3k | 2026-01 | Apache-2.0 |
+| [ComfyUI_examples](https://github.com/comfyanonymous/ComfyUI_examples) | Official example graphs, including video models. Good reference when a downloaded workflow fails. | 4.8k | 2025-11 | Custom |
+| [comfyui_controlnet_aux](https://github.com/Fannovel16/comfyui_controlnet_aux) | Preprocessors for ControlNet: depth, pose, lineart and friends. | 4.3k | 2026-12 | Apache-2.0 |
+| [ComfyUI-GGUF](https://github.com/city96/ComfyUI-GGUF) | Run quantised models on cards that would otherwise be too small. | 4.4k | 2026-01 | Apache-2.0 |
 | [ComfyUI-LTXVideo](https://github.com/Lightricks/ComfyUI-LTXVideo) | Official LTX-Video nodes, with the options the generic loader misses. | 4.3k | 2026-11 | Custom |
-| [rgthree-comfy](https://github.com/rgthree/rgthree-comfy) | Workflow ergonomics: reroutes, groups, seed control. | 3.8k | 2026-10 | MIT |
+| [rgthree-comfy](https://github.com/rgthree/rgthree-comfy) | Workflow ergonomics: reroutes, groups, seed control. | 3.8k | 2026-12 | MIT |
 | [ComfyUI-AnimateDiff-Evolved](https://github.com/Kosinkadink/ComfyUI-AnimateDiff-Evolved) | The maintained AnimateDiff implementation for ComfyUI. | 3.6k | 2026-07 | Apache-2.0 |
 | [ComfyUI-KJNodes](https://github.com/kijai/ComfyUI-KJNodes) | The utility node pack most advanced video graphs end up depending on. | 3.5k | 2026-12 | GPL-3.0 |
 | [ComfyUI-Impact-Pack](https://github.com/ltdrdata/ComfyUI-Impact-Pack) | Detectors and detailers for faces and regions. | 3.4k | 2026-12 | GPL-3.0 |
 | [ComfyUI-Custom-Scripts](https://github.com/pythongosssss/ComfyUI-Custom-Scripts) | Small UI quality-of-life fixes that add up. | 3.3k | 2026-02 | MIT |
 | [ComfyUI-SeedVR2 VideoUpscaler](https://github.com/numz/ComfyUI-SeedVR2_VideoUpscaler) | One-step video upscaling inside a graph, instead of a separate ffmpeg round-trip. | 3.0k | 2026-11 | Apache-2.0 |
-| [ComfyUI-Easy-Use](https://github.com/yolain/ComfyUI-Easy-Use) | Simplified loaders and presets for people who do not want to wire everything. | 2.9k | 2026-11 | GPL-3.0 |
+| [ComfyUI-Easy-Use](https://github.com/yolain/ComfyUI-Easy-Use) | Simplified loaders and presets for people who do not want to wire everything. | 2.9k | 2026-12 | GPL-3.0 |
 | [ComfyUI-to-Python-Extension](https://github.com/pydn/ComfyUI-to-Python-Extension) | Converts a graph into a standalone Python script. The bridge from prototyping to a repeatable pipeline. | 2.4k | 2026-05 | MIT |
 | [desktop](https://github.com/Comfy-Org/desktop) | The official desktop build, which removes the browser and Python setup from the first run. | 2.4k | 2026-06 | GPL-3.0 |
 | [ComfyUI-LivePortraitKJ](https://github.com/kijai/ComfyUI-LivePortraitKJ) | LivePortrait inside a graph, without a separate Python environment. | 2.2k | 2024-08 | MIT |
 | [ComfyUI_frontend](https://github.com/Comfy-Org/ComfyUI_frontend) | The front-end implementation, if you need to embed or extend the graph editor. | 2.2k | 2026-12 | GPL-3.0 |
-| [ComfyUI-VideoHelperSuite](https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite) | Load, preview and combine video inside a graph. Almost mandatory. | 2.0k | 2026-11 | GPL-3.0 |
+| [ComfyUI-VideoHelperSuite](https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite) | Load, preview and combine video inside a graph. Almost mandatory. | 2.0k | 2026-12 | GPL-3.0 |
 | [was-node-suite-comfyui](https://github.com/WASasquatch/was-node-suite-comfyui) | A grab bag of image, text and logic nodes. | 1.9k | 2026-12 | MIT |
 | [ComfyUI-Docker](https://github.com/YanWenKun/ComfyUI-Docker) | Docker images with the CUDA and model plumbing already done. | 1.7k | 2026-12 | Custom |
 | [workflow_templates](https://github.com/Comfy-Org/workflow_templates) | The stock workflow templates shipped with the app. | 1.6k | 2026-12 | MIT |
@@ -62,10 +62,10 @@ Pipelines where a model plans the edit and a renderer executes it. Read the lice
 
 | Project | What it gives you | Stars | Updated | Licence |
 |---|---|---|---|---|
-| [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | 41 FFmpeg tools exposed to coding agents through a machine-readable contract and an MCP server. | 17k | 2026-12 | MIT |
-| [VideoAgent](https://github.com/HKUDS/VideoAgent) | An agentic framework that understands, edits and remakes video. | 2.2k | 2026-12 | MIT |
+| [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | 41 FFmpeg tools exposed to coding agents through a machine-readable contract and an MCP server. | 18k | 2026-12 | MIT |
+| [VideoAgent](https://github.com/HKUDS/VideoAgent) | An agentic framework that understands, edits and remakes video. | 2.3k | 2026-12 | MIT |
 | [BaoCut](https://github.com/JimLiu/baocut) | Transcribes, subtitles, translates and cuts on an editable timeline, with an agent driving the edit. | 2.0k | 2026-12 | Custom |
-| [agent](https://github.com/diffusionstudio/agent) | Agent layer for the diffusion studio editor. | 305 | 2025-02 | MIT |
+| [agent](https://github.com/diffusionstudio/agent) | Agent layer for the diffusion studio editor. | 304 | 2025-02 | MIT |
 
 Our own take on the same idea is the [OrkasVideoStudio workflow](../skills/post-production/orkas-videostudio-workflow.md) — plan, draft, review, then verify before delivery.
 

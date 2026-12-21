@@ -5,7 +5,7 @@
 Transcription, caption styling, translation and localisation. Whisper made transcription a solved-ish problem; deciding how many characters a viewer can read per second is still craft.
 
 <!-- metrics:start -->
-**28 GitHub projects** · 462k stars combined · 49k forks · 86% pushed in the last 12 months.
+**28 GitHub projects** · 464k stars combined · 50k forks · 86% pushed in the last 12 months.
 
 <sub>**Updated** = last push · `Custom` = the repo ships its own licence. Tables are ordered by stars, not by preference. Metrics refresh weekly via [scripts/awesome.mjs](../scripts/awesome.mjs).</sub>
 <!-- metrics:end -->
@@ -16,22 +16,22 @@ Transcription, caption styling, translation and localisation. Whisper made trans
 |---|---|---|---|---|
 | [Whisper](https://github.com/openai/whisper) | The reference implementation. Use it to produce honest baseline transcripts. | 115k | 2026-08 | MIT |
 | [whisper.cpp](https://github.com/ggml-org/whisper.cpp) | CPU and Apple-silicon transcription with no Python. Ideal for batch jobs on a laptop. | 56k | 2026-12 | MIT |
-| [faster-whisper](https://github.com/SYSTRAN/faster-whisper) | CTranslate2 port: several times faster than the reference at the same accuracy. | 28k | 2026-11 | MIT |
+| [faster-whisper](https://github.com/SYSTRAN/faster-whisper) | CTranslate2 port: several times faster than the reference at the same accuracy. | 28k | 2026-12 | MIT |
 | [WhisperX](https://github.com/m-bain/whisperX) | Word-level timestamps and speaker diarisation. What you want for karaoke-style captions or multi-speaker edits. | 27k | 2026-11 | BSD-2-Clause |
-| [Buzz](https://github.com/chidiwilliams/buzz) | Desktop app around Whisper, with translation and a timeline view. | 23k | 2026-12 | MIT |
+| [Buzz](https://github.com/chidiwilliams/buzz) | Desktop app around Whisper, with translation and a timeline view. | 24k | 2026-12 | MIT |
 | [FunASR](https://github.com/modelscope/FunASR) | Training and inference toolkit with VAD, punctuation and diarisation. | 21k | 2026-12 | MIT |
-| [VideoLingo](https://github.com/Huanshere/VideoLingo) | Netflix-style subtitle cutting, translation and dubbing in one pipeline. | 20k | 2026-11 | Apache-2.0 |
+| [VideoLingo](https://github.com/Huanshere/VideoLingo) | Netflix-style subtitle cutting, translation and dubbing in one pipeline. | 20k | 2026-12 | Apache-2.0 |
 | [VideoCaptioner](https://github.com/WEIFENG2333/VideoCaptioner) | LLM-assisted subtitling: split sentences, correct, translate, export. Chinese-first, works in English. | 17k | 2026-09 | GPL-3.0 |
 | [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) | On-device speech stack: ASR, TTS, diarisation and VAD in one runtime. | 17k | 2026-12 | Apache-2.0 |
 | [insanely-fast-whisper](https://github.com/Vaibhavs10/insanely-fast-whisper) | Batched Whisper that finishes a podcast in minutes. | 13k | 2025-10 | Apache-2.0 |
 | [WhisperLiveKit](https://github.com/QuentinFuxa/WhisperLiveKit) | Real-time transcription with diarisation and translation, local. | 11k | 2026-12 | Apache-2.0 |
 | [pyannote-audio](https://github.com/pyannote/pyannote-audio) | Speaker diarisation, the component every multi-speaker caption job needs. | 11k | 2026-12 | MIT |
-| [SmartSub](https://github.com/buxuku/SmartSub) | Desktop batch tool: transcribe, translate, clone a voice and burn in, all offline. | 6.3k | 2026-12 | MIT |
+| [SmartSub](https://github.com/buxuku/SmartSub) | Desktop batch tool: transcribe, translate, clone a voice and burn in, all offline. | 6.4k | 2026-12 | MIT |
 | [whisper-diarization](https://github.com/MahmoudAshraf97/whisper-diarization) | Whisper plus diarisation, wired together already. | 5.7k | 2026-08 | BSD-2-Clause |
-| [Qwen3-ASR](https://github.com/QwenLM/Qwen3-ASR) | Alibaba's ASR family, strong on Chinese dialects and noisy audio. | 4.0k | 2026-06 | Apache-2.0 |
+| [Qwen3-ASR](https://github.com/QwenLM/Qwen3-ASR) | Alibaba's ASR family, strong on Chinese dialects and noisy audio. | 4.1k | 2026-06 | Apache-2.0 |
 | [whisper_streaming](https://github.com/ufal/whisper_streaming) | Streaming Whisper for live captioning. | 3.7k | 2025-11 | MIT |
 | [Whisper-WebUI](https://github.com/jhj0517/Whisper-WebUI) | Simple subtitle WebUI when you do not want to touch Python. | 2.9k | 2025-12 | Apache-2.0 |
-| [MOSS-Transcribe-Diarize](https://github.com/OpenMOSS/MOSS-Transcribe-Diarize) | A 0.9B model for long-form transcription with speaker labels. | 2.3k | 2026-10 | Apache-2.0 |
+| [MOSS-Transcribe-Diarize](https://github.com/OpenMOSS/MOSS-Transcribe-Diarize) | A 0.9B model for long-form transcription with speaker labels. | 2.4k | 2026-10 | Apache-2.0 |
 
 ## Edit and typeset
 
