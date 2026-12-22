@@ -47,6 +47,7 @@ Where AI video actually gets assembled: node graphs, wrapper nodes, and the Pyth
 | [workflow_templates](https://github.com/Comfy-Org/workflow_templates) | The stock workflow templates shipped with the app. | 1.6k | 2026-12 | MIT |
 | [ComfyUI-CogVideoXWrapper](https://github.com/kijai/ComfyUI-CogVideoXWrapper) | CogVideoX nodes with memory-saving modes. | 1.5k | 2025-08 | Apache-2.0 |
 | [comfy-cli](https://github.com/Comfy-Org/comfy-cli) | Install, update and manage environments from the terminal. | 1.1k | 2026-12 | GPL-3.0 |
+| [SeedanceComfyUI](https://github.com/AceDataCloud/SeedanceComfyUI) | Submit video once and retrieve the original task in a separate graph. Generation requires a metered Ace Data Cloud credential. | 0 | 2026-12 | MIT |
 
 ## Programmatic and hosted runtimes
 
