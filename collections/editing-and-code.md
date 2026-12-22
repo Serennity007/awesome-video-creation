@@ -50,6 +50,7 @@ Editors, command-line tools, and the code-driven route. The short version: use a
 | [OpenTimelineIO](https://github.com/AcademySoftwareFoundation/OpenTimelineIO) | Interchange format and API for timelines, so tools stop losing your cuts. | 2.2k | 2026-12 | Apache-2.0 |
 | [MLT](https://github.com/mltframework/mlt) | The multimedia framework behind Kdenlive and Shotcut. | 1.9k | 2026-12 | LGPL-2.1 |
 | [vid.stab](https://github.com/georgmartius/vid.stab) | The classic video stabiliser library, still used inside other tools. | 1.0k | 2026-08 | Custom |
+| [Hookcut](https://github.com/CancelYourSaas/hookcut-mcp) | MCP server that turns long podcasts, talks and streams into branded captioned vertical shorts: your AI reads the transcript and picks the moments, Hookcut cuts them on your machine. Needs uv and FFmpeg with libass. | 0 | 2026-12 | MIT |
 
 ## Capture
 
