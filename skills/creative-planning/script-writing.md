@@ -112,6 +112,7 @@ Remove:
 | Claude / ChatGPT | Script generation & iteration | All script types |
 | Notion AI | Script + production notes together | Team collaboration |
 | Google Docs | Collaborative editing | Client scripts |
+| [Quarry](https://thestoryshack.com/writer/screenwriting-software/) | Format dialogue and action, then export a screenplay PDF | Scripted scenes (free account required) |
 | Hemingway Editor | Readability check | Simplifying language |
 | Text-to-Speech | Test spoken flow | Catching awkward phrasing |
 | Miro / FigJam | Mind mapping structure | Complex topics |
