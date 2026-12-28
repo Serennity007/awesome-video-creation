@@ -16,12 +16,12 @@ How video models are trained and scored. Read this before you believe a comparis
 |---|---|---|---|---|
 | [SlowFast](https://github.com/facebookresearch/SlowFast) | Video understanding baseline. Useful when your generated motion has to be measurable. | 7.5k | 2026-03 | Apache-2.0 |
 | [vmaf](https://github.com/Netflix/vmaf) | Perceptual quality metric used in encoding decisions across the industry. | 5.7k | 2026-12 | Custom |
-| [mmaction2](https://github.com/open-mmlab/mmaction2) | Action recognition toolbox and the datasets that come with it. | 5.2k | 2026-03 | Apache-2.0 |
+| [mmaction2](https://github.com/open-mmlab/mmaction2) | Action recognition toolbox and the datasets that come with it. | 5.2k | 2026-12 | Apache-2.0 |
 | [VBench](https://github.com/Vchitect/VBench) | The de-facto benchmark for generated video quality: 16 dimensions from subject consistency to motion smoothness. | 1.9k | 2026-08 | Apache-2.0 |
-| [StreamEval](https://github.com/StreamEval/StreamEval) | Interactive streaming video generation, evaluated while it is still being generated. | 564 | 2026-10 | Apache-2.0 |
-| [DOVER](https://github.com/VQAssessment/DOVER) | Video quality assessment that tracks human preference better than PSNR. | 543 | 2024-08 | Custom |
+| [StreamEval](https://github.com/StreamEval/StreamEval) | Interactive streaming video generation, evaluated while it is still being generated. | 566 | 2026-10 | Apache-2.0 |
+| [DOVER](https://github.com/VQAssessment/DOVER) | Video quality assessment that tracks human preference better than PSNR. | 542 | 2024-08 | Custom |
 | [DVQA](https://github.com/Tencent/DVQA) | Deep video quality assessment, with a public benchmark. | 483 | 2022-12 | Custom |
-| [Video-Bench](https://github.com/Video-Bench/Video-Bench) | Video generation benchmark with an emphasis on perceptual and semantic alignment. | 82 | 2025-06 | Apache-2.0 |
+| [Video-Bench](https://github.com/Video-Bench/Video-Bench) | Video generation benchmark with an emphasis on perceptual and semantic alignment. | 83 | 2025-06 | Apache-2.0 |
 
 The [VBench project page](https://vchitect.github.io/VBench-project/) keeps the leaderboard, which is more useful than the repository when you just want to compare models.
 
@@ -36,7 +36,7 @@ The [VBench project page](https://vchitect.github.io/VBench-project/) keeps the 
 | [OpenVid-1M](https://github.com/NJU-PCALab/OpenVid-1M) | A million high-quality video-text pairs with a reproducible filter. | 489 | 2025-05 | Custom |
 | [Video-Dataset-Loading-Pytorch](https://github.com/RaivoKoot/Video-Dataset-Loading-Pytorch) | Dataloaders that do not run out of memory. Unglamorous and essential. | 474 | 2023-01 | BSD-2-Clause |
 | [CelebV-Text](https://github.com/celebv-text/CelebV-Text) | Large-scale facial video-text dataset for talking-head work. | 409 | 2024-01 | Custom |
-| [Video Generation Post-Training list](https://github.com/people-robots/Awesome-Video-Generation-Post-Training) | Papers, datasets and benchmarks for post-training and alignment. | 216 | 2026-12 | MIT |
+| [Video Generation Post-Training list](https://github.com/people-robots/Awesome-Video-Generation-Post-Training) | Papers, datasets and benchmarks for post-training and alignment. | 217 | 2026-12 | MIT |
 | [Hugging Face Datasets](https://huggingface.co/datasets) | Where most video datasets actually end up being hosted and versioned. | — | — | Platform |
 
 Historical corpora still appear in papers but are hard to obtain legitimately: WebVid (withdrawn), HD-VILA, HowTo100M, Kinetics (YouTube links, many dead). If a paper's results depend on them, treat the reproduction as uncertain.
