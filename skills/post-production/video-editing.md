@@ -184,6 +184,18 @@ LINKEDIN / TWITTER:
 
 ## Templates
 
+### Export handoff checklist
+
+Start with the approved cut list, not the export folder. Four cuts in three aspect ratios and two languages make 24 videos. With one subtitle file per video, 48 files can still be wrong:
+
+| Expected | Received | Action |
+|----------|----------|--------|
+| `wide-en-B-v3.mp4` and `wide-en-B-v3.srt` | `wide-en-B-v2.mp4` and `wide-en-B-v2.srt` | Request both v3 files. Do not rename the v2 pair. |
+
+1. Use one row per video in a [sample deliverables checklist](https://github.com/Joshua-Stapleton/video-delivery-brief/tree/main/examples/video-deliverables-template) or your own sheet. Record the exact name, dimensions, frame rate and required captions.
+2. Compare the folder against those rows in both directions. Flag missing files and unexpected drafts separately.
+3. Open the exports, not just the timeline. Check the frame shape and audio, and watch the final caption through the cut. Recheck the whole folder after replacements.
+
 ### YouTube Video Editing Timeline
 
 ```markdown
@@ -231,6 +243,7 @@ A4: Voiceover / additional audio
 - [ ] All text is legible at 1080p
 - [ ] Video length matches target
 - [ ] Export settings match platform requirements
+- [ ] Each promised version and subtitle file is present, with no unintended drafts
 
 ## Pro Tips
 
@@ -259,7 +272,7 @@ A4: Voiceover / additional audio
 2. **粗剪** - 导入同步、选择最佳片段、初步排列
 3. **精剪** - 调整节奏、J/L剪辑、整合B-roll、音效设计
 4. **调色** - 色彩校正、创意调色、肤色处理、镜头匹配
-5. **导出** - 根据平台选择正确设置
+5. **导出** - 根据平台选择正确设置。按交付清单逐一核对版本和字幕文件，排除旧稿，并播放导出文件检查画幅、声音和最后一句字幕。
 
 ### 常见陷阱
 
